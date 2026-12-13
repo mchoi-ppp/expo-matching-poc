@@ -1,0 +1,31 @@
+{
+  "coordinates": [
+    {
+      "ref": "standard/img-01/p1/2",
+      "case": "회전 90°",
+      "quote": "Routine Treat Ingredients"
+    },
+    {
+      "ref": "standard/img-07/p1/2",
+      "case": "분할 왼쪽 p1",
+      "quote": "디니어 D.NEAR"
+    },
+    {
+      "ref": "standard/img-07/p2/1",
+      "case": "분할 오른쪽 p2",
+      "quote": "럴퍼즈 Lullpaws"
+    }
+  ],
+  "enhanced_candidates": [
+    {
+      "image_id": "img-04",
+      "observation": "원본의 제품 목록·가격표·사이즈표가 한 요소(`standard/img-04/p1/7`)에 합쳐졌고 가격표의 ‘어부바 4’가 한 행에서 ‘여부바 4’로 인식됐습니다.",
+      "measure": "제품명 일치와 제품·사이즈·가격의 행 연결, 근거 영역이 어느 표를 가리키는지 확인합니다."
+    },
+    {
+      "image_id": "img-05",
+      "observation": "원본 오른쪽 하단 부스 표의 행과 값은 Standard 요소 5·6에 텍스트로 담기지 않았고, 연락 담당자 ‘Cathy Li’는 요소 9에서 ‘Cathy 니’로 인식됐습니다.",
+      "measure": "원본에서 판독 가능한 표 셀과 담당자 이름의 일치, 연결된 근거 영역을 확인합니다."
+    }
+  ]
+}

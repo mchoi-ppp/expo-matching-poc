@@ -1,0 +1,28 @@
+{
+  "fields": [
+    "용품"
+  ],
+  "samples": [
+    {
+      "group_id": "co-4ff67c8eb4a6",
+      "field": "용품"
+    },
+    {
+      "group_id": "co-928f3b7d32ff",
+      "field": "용품"
+    }
+  ],
+  "topics": [
+    {
+      "id": "supplies-care",
+      "field": "용품",
+      "question": "용품 카탈로그의 식기와 식기세척기 사용 표기를 어떻게 구분하는가?",
+      "fields": [
+        "제품·서비스",
+        "제공 역량"
+      ],
+      "evidence_type": "역할 정의와 문서상 적용 범위",
+      "priority": 1
+    }
+  ]
+}

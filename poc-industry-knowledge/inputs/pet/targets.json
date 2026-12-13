@@ -1,0 +1,27 @@
+{
+  "fields": [
+    "펫푸드",
+    "용품",
+    "헬스케어",
+    "펫테크"
+  ],
+  "groups": 88,
+  "common": [
+    5,
+    10
+  ],
+  "per_field": [
+    3,
+    5
+  ],
+  "cases": [
+    5,
+    10
+  ],
+  "concepts": [
+    50,
+    100
+  ],
+  "max_originals": 50,
+  "minimum_enriched_fields": 2
+}

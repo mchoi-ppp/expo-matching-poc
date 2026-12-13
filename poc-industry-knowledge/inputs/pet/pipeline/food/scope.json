@@ -1,0 +1,57 @@
+{
+  "fields": [
+    "펫푸드"
+  ],
+  "samples": [
+    {
+      "group_id": "co-48c5e1d53055",
+      "field": "펫푸드"
+    },
+    {
+      "group_id": "co-b95a2b4b133f",
+      "field": "펫푸드"
+    },
+    {
+      "group_id": "co-177f7f2d2b14",
+      "field": null
+    }
+  ],
+  "topics": [
+    {
+      "id": "common-manufacturing",
+      "field": "공통",
+      "question": "업종에 공통으로 재사용할 제조 활동은 어떻게 정의하는가?",
+      "fields": [],
+      "evidence_type": "역할 정의와 문서상 적용 범위",
+      "priority": 1
+    },
+    {
+      "id": "food-scope",
+      "field": "펫푸드",
+      "question": "펫푸드는 공개 산업 분류에서 어떤 범위로 집계되는가?",
+      "fields": [
+        "사업 정보"
+      ],
+      "evidence_type": "역할 정의와 문서상 적용 범위",
+      "priority": 1
+    },
+    {
+      "id": "food-history",
+      "field": "펫푸드",
+      "question": "펫푸드 분야에서 당사자와 시점이 공개된 제휴 사례는 무엇인가?",
+      "fields": [],
+      "evidence_type": "역할 정의와 문서상 적용 범위",
+      "priority": 1
+    },
+    {
+      "id": "food-contract",
+      "field": "펫푸드",
+      "question": "카탈로그에 나온 OEM·ODM 맞춤 생산의 역할과 설계 범위는 어떻게 구별하는가?",
+      "fields": [
+        "제공 역량"
+      ],
+      "evidence_type": "역할 정의와 문서상 적용 범위",
+      "priority": 1
+    }
+  ]
+}

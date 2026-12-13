@@ -1,0 +1,26 @@
+{
+  "mappings": [
+    {
+      "id": "sinofiz-manufacturing",
+      "field": "용품",
+      "role_id": "role-manufacturer",
+      "group_id": "co-4ff67c8eb4a6",
+      "fact_id": "f3",
+      "ref": "standard/img-71e8caef54e2/p1/3",
+      "reason": "고양이 모래의 연구·생산·판매와 생산 거점을 소개한다."
+    },
+    {
+      "id": "maggy-production-unconfirmed",
+      "field": "용품",
+      "role_id": "role-manufacturer",
+      "group_id": "co-928f3b7d32ff",
+      "fact_id": "f5",
+      "ref": "standard/img-5b59d92eb74a/p1/4",
+      "reason": "식기세척기 사용 가능 문구만으로 자사 제조 역할을 확인하기 어렵다.",
+      "gap": "식기 제작 주체와 세척 가능 부품 범위가 확인되지 않았다.",
+      "status": "보류"
+    }
+  ],
+  "proposals": [],
+  "request_intents": []
+}

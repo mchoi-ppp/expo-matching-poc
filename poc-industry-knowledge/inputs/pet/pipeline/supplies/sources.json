@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cdc",
+    "original_id": "cdc",
+    "publisher": "미국 CDC",
+    "title": "About Cleaning and Disinfecting Pet Supplies",
+    "url": "https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html",
+    "location": "Pet bowls 및 Using a dishwasher",
+    "scope": "미국 가정의 반려동물 식기 관리 안내",
+    "claim": "먹이의 종류에 따라 식기를 씻는 주기를 나누고 식기세척기 사용은 적합 표시가 있는 품목에 한정한다.",
+    "field": "용품",
+    "checked_at": "2026-12-13",
+    "allowed": true,
+    "ai_generated": true,
+    "question_ids": [
+      "supplies-care"
+    ]
+  }
+]

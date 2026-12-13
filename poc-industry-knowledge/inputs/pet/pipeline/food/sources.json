@@ -1,0 +1,76 @@
+[
+  {
+    "id": "census-manufacturing",
+    "original_id": "census-manufacturing",
+    "publisher": "U.S. Census Bureau",
+    "title": "2022 NAICS Manual",
+    "url": "https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf#page=143",
+    "scope": "미국 산업 분류의 제조 활동 정의. 한국 업체의 등록 업종 판단에는 사용하지 않는다.",
+    "location": "PDF 143쪽, Sector 31–33 Manufacturing, The Sector as a Whole",
+    "claim": "제조 활동은 재료나 부품을 가공해 제품을 생산하는 활동을 포괄한다. 일부 사업체는 생산을 다른 사업체에 위탁한다.",
+    "field": "공통",
+    "checked_at": "2026-12-14",
+    "allowed": true,
+    "ai_generated": true,
+    "question_ids": [
+      "common-manufacturing"
+    ]
+  },
+  {
+    "id": "appa",
+    "original_id": "appa",
+    "publisher": "APPA",
+    "title": "Pet Industry Market Size, Trends & Statistics",
+    "url": "https://americanpetproducts.org/industry-trends-and-stats",
+    "location": "Pet Industry Expenditures 및 산출 방법",
+    "scope": "미국 반려동물 소비 분류",
+    "claim": "사료·간식, 용품 등, 동물병원 진료와 기타 서비스를 분리 집계한다. 미용·훈련 등은 기타 서비스에 들어간다.",
+    "field": "공통",
+    "checked_at": "2026-12-13",
+    "allowed": true,
+    "ai_generated": true,
+    "question_ids": [
+      "food-scope"
+    ]
+  },
+  {
+    "id": "krei",
+    "original_id": "krei",
+    "publisher": "한국농촌경제연구원",
+    "title": "농식품산업 신성장동력 창출을 위한 펫푸드 산업 육성 과제",
+    "url": "https://www.krei.re.kr/attach/pdf/60435790-abbd-4c5f-8880-022137f546f5.pdf#page=98",
+    "location": "3장 주 51·52 (PDF 98쪽)",
+    "scope": "2023년 국내 펫푸드 제조·위탁생산 조사",
+    "claim": "OEM은 주문자 요구와 상표를 따르는 생산이고 ODM은 제조사의 설계·개발 역량을 활용하는 방식이다. 실제 설계 분담은 건별 확인이 필요하다.",
+    "field": "펫푸드",
+    "checked_at": "2026-12-13",
+    "allowed": true,
+    "ai_generated": true,
+    "question_ids": [
+      "food-contract"
+    ]
+  },
+  {
+    "id": "monge",
+    "original_id": "monge",
+    "publisher": "밀레펫",
+    "title": "MILLE PET 회사 연혁",
+    "url": "https://www.millepet.com/brand-story/mille-pet/",
+    "location": "연혁 2017년 항목",
+    "scope": "국내 유통사 스스로 밝힌 과거 계약",
+    "claim": "밀레펫은 2017년 몬지 독점 계약을 기록했다. 현재 유효성·신규 유통 의향은 알 수 없다.",
+    "field": "펫푸드",
+    "checked_at": "2026-12-13",
+    "allowed": true,
+    "ai_generated": true,
+    "case_id": "case-monge",
+    "parties": [
+      "밀레펫",
+      "몬지"
+    ],
+    "event_date": "2017",
+    "question_ids": [
+      "food-history"
+    ]
+  }
+]

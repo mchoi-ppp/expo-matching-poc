@@ -1,0 +1,32 @@
+{
+  "areas": [
+    {
+      "id": "area-pet-supplies",
+      "name": "반려동물 용품",
+      "field": "용품",
+      "source_ids": [
+        "cdc"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "term-dishwasher-safe",
+      "kind": "term",
+      "name": "식기세척기 사용 적합",
+      "definition": "제품 설명에서 사용 가능으로 표시한 품목에 적용하는 관리 조건이다. 부속품도 포함하는지는 별도로 확인한다.",
+      "context": "반려동물용 식기의 세척 안내",
+      "aliases": [
+        "dishwasher-safe"
+      ],
+      "fields": [
+        "용품"
+      ],
+      "source_ids": [
+        "cdc"
+      ]
+    }
+  ],
+  "edges": [],
+  "cases": []
+}

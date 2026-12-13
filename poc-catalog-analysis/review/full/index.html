@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>문서 이미지 검토</title>
+  <link rel="stylesheet" href="assets/review.css">
+  <script defer src="assets/data.js"></script>
+  <script defer src="assets/review.js"></script>
+</head>
+<body>
+  <aside class="sidebar" aria-label="샘플 선택">
+    <header><p class="eyebrow">문서 처리 검증</p><h1>샘플 검토</h1><p id="overall"></p></header>
+    <div id="catalog-controls" class="catalog-controls" hidden>
+      <div id="catalog-modes" class="catalog-modes" aria-label="검토 목록"></div>
+      <input id="catalog-search" type="search" placeholder="업체·브랜드·파일 검색" aria-label="검토 목록 검색">
+    </div>
+    <nav id="samples" aria-label="이미지 목록"></nav>
+    <footer><a id="report-switch" href="full/index.html">전체 이미지</a><a id="grouping-link" href="grouping.csv" hidden>그룹 CSV</a><a href="review.csv">평가 CSV</a><a href="summary.md">검토 요약</a></footer>
+  </aside>
+  <main>
+    <header class="topline">
+      <div><p class="eyebrow" id="image-id"></p><h2 id="filename">이미지 선택</h2><p id="sample-reason"></p></div>
+      <div class="report-actions">
+        <span id="status" class="status"></span>
+        <button id="compare" class="compare-button" type="button" aria-pressed="false" aria-controls="parse-panel">API 비교</button>
+      </div>
+    </header>
+    <nav id="group-images" class="group-images" aria-label="선택한 업체의 이미지" hidden></nav>
+    <div id="columns" class="columns">
+      <section class="scan panel" aria-labelledby="scan-heading">
+        <header class="scan-header">
+          <h3 id="scan-heading">스캔 이미지</h3>
+          <div class="tools" aria-label="이미지 확대 및 축소">
+            <button id="minus" type="button" aria-label="축소">−</button><output id="zoom" aria-live="polite"></output><button id="plus" type="button" aria-label="확대">+</button>
+            <button id="fit" type="button">맞춤</button>
+          </div>
+        </header>
+        <div class="views" id="views" aria-label="이미지 보기"></div>
+        <div id="viewport" tabindex="0" aria-label="스캔 이미지. 확대 후 드래그하거나 방향키로 이동할 수 있습니다.">
+          <div id="stage"><img id="scan" alt=""><canvas id="outline" aria-hidden="true"></canvas></div>
+        </div>
+        <p class="scan-caption" id="scan-caption" aria-live="polite"></p>
+      </section>
+      <section id="parse-panel" class="panel" aria-labelledby="parse-heading" hidden>
+        <header class="result-header">
+          <h3 id="parse-heading">Upstage · 파싱 결과</h3>
+          <select id="parse-page" aria-label="Upstage 페이지"></select>
+        </header>
+        <div id="parse-results" class="results" aria-label="Upstage 페이지 인식 결과" tabindex="0"></div>
+      </section>
+      <section class="panel result" aria-labelledby="result-heading">
+        <header class="result-header"><h3 id="result-heading">OpenAI · 구조화 결과</h3><label id="mode-wrap" hidden>파싱 모드 <select id="mode" aria-label="파싱 모드"></select></label></header>
+        <div id="results" class="results"></div>
+      </section>
+    </div>
+  </main>
+  <noscript>검토 보고서를 보려면 브라우저에서 JavaScript를 켜세요.</noscript>
+</body>
+</html>

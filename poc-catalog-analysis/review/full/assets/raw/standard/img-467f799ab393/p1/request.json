@@ -1,0 +1,16 @@
+{
+  "service": "upstage",
+  "endpoint": "https://api.upstage.ai/v1/document-digitization",
+  "options": {
+    "model": "document-parse-260930",
+    "ocr": "force",
+    "coordinates": "true",
+    "output_formats": "[\"text\",\"html\",\"markdown\"]",
+    "mode": "standard",
+    "submitted_sha256": "90bc4c25629d60d1cce94be395c5bbd1fd8b173ca1fe5cd7402a06af5a669bb1"
+  },
+  "payload_sha256": "b0cc9f3c2e4e408bd16861e7dca6dfc5bbbc73c21ebc4a9eadb965dcae3b7bf5",
+  "max_cost_usd": "0.01",
+  "approved_budget_usd": "12.00",
+  "started_utc": "2026-12-05T17:02:37.769788+00:00"
+}

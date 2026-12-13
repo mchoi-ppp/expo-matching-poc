@@ -1,0 +1,35 @@
+{
+  "areas": [
+    {
+      "id": "area-pet-food",
+      "name": "펫푸드",
+      "field": "펫푸드",
+      "source_ids": [
+        "appa"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "role-manufacturer",
+      "kind": "role",
+      "name": "제조 주체",
+      "definition": "원료나 구성 요소에 가공을 가해 제품을 생산하는 주체. 판매나 브랜드 보유만으로 제조 역할을 확정하지 않는다.",
+      "source_ids": [
+        "census-manufacturing"
+      ],
+      "ai_generated": true
+    }
+  ],
+  "edges": [],
+  "cases": [
+    {
+      "id": "public-monge-2017",
+      "case_id": "case-monge",
+      "source_ids": [
+        "monge"
+      ],
+      "field": "펫푸드"
+    }
+  ]
+}

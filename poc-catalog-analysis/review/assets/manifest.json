@@ -1,0 +1,506 @@
+[
+  {
+    "id": "img-01",
+    "filename": "ACTIVEPET_5.jpg",
+    "reason": "회전된 영문 원재료 안내",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-01/p1.jpg",
+        "width": 1850,
+        "height": 2437,
+        "sha256": "d585a2fb3eb50546e79688c55a9f540d5ce33f0a135023493f5fdb2f60903825",
+        "rotation_ccw": 90,
+        "crop_rotated": [
+          0,
+          0,
+          1850,
+          2437
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          0,
+          1.0,
+          0.0,
+          -1.0,
+          0,
+          2437.0
+        ],
+        "page_to_original": [
+          0,
+          -1.0,
+          2437,
+          1.0,
+          0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-01/original.jpg",
+      "width": 2437,
+      "height": 1850,
+      "sha256": "b79c6216df886a81f8c544146cd29254da4a78c0dbf84380202bd18142dc6d07"
+    }
+  },
+  {
+    "id": "img-02",
+    "filename": "CROFF_2.jpg",
+    "reason": "한글 소형 본문과 세로 단 구성",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-02/p1.jpg",
+        "width": 2411,
+        "height": 1707,
+        "sha256": "900e1e47233a5365a17921413c643efee9527f998c737132ee90392d09edde3a",
+        "rotation_ccw": 0,
+        "crop_rotated": [
+          0,
+          0,
+          2411,
+          1707
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          1.0,
+          0,
+          0.0,
+          0,
+          1.0,
+          0.0
+        ],
+        "page_to_original": [
+          1.0,
+          0,
+          0,
+          0,
+          1.0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-02/original.jpg",
+      "width": 2411,
+      "height": 1707,
+      "sha256": "a17ddfd809962444d3bc14012dd43eb9bc9e284f2f59d34e694844efaf0d2ce3"
+    }
+  },
+  {
+    "id": "img-03",
+    "filename": "LEFU_4.jpg",
+    "reason": "중문·영문 제품 그리드",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-03/p1.jpg",
+        "width": 3000,
+        "height": 2259,
+        "sha256": "5ed9d4f0dc0081eea1e8af682fa3e2060237e043c219a74b470571fbb86c3aef",
+        "rotation_ccw": 0,
+        "crop_rotated": [
+          0,
+          0,
+          3131,
+          2358
+        ],
+        "resize": [
+          0.9581603321622485,
+          0.9580152671755725
+        ],
+        "original_to_page": [
+          0.9581603321622485,
+          0,
+          0.0,
+          0,
+          0.9580152671755725,
+          0.0
+        ],
+        "page_to_original": [
+          1.0436666666666667,
+          0,
+          0,
+          0,
+          1.043824701195219,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-03/original.jpg",
+      "width": 3131,
+      "height": 2358,
+      "sha256": "925ee8ccd294e9cdc2dd91b0994e40a999ed5239195943457ec11ad0fad020c8"
+    }
+  },
+  {
+    "id": "img-04",
+    "filename": "PENGINEER_2.jpg",
+    "reason": "한글 제품군·가격·사이즈 표",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-04/p1.jpg",
+        "width": 2442,
+        "height": 1665,
+        "sha256": "6d05b35c9ea1eeeab6085e81308c434e35b88c5c51380cc6a9a5fd7330e99620",
+        "rotation_ccw": 0,
+        "crop_rotated": [
+          0,
+          0,
+          2442,
+          1665
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          1.0,
+          0,
+          0.0,
+          0,
+          1.0,
+          0.0
+        ],
+        "page_to_original": [
+          1.0,
+          0,
+          0,
+          0,
+          1.0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-04/original.jpg",
+      "width": 2442,
+      "height": 1665,
+      "sha256": "c7b22d1608c45631bddab625b149d652e3773e4afeb9ce7d12e1e571d91ce586"
+    }
+  },
+  {
+    "id": "img-05",
+    "filename": "PET FAIR ASIA_2.jpg",
+    "reason": "회전된 전시장 지도와 참가 브랜드 로고",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-05/p1.jpg",
+        "width": 1790,
+        "height": 1791,
+        "sha256": "e264f6a16d1a14b1769d8beba34779408362fb9426661ed967143decd3df5b71",
+        "rotation_ccw": 90,
+        "crop_rotated": [
+          0,
+          0,
+          1790,
+          1791
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          0,
+          1.0,
+          0.0,
+          -1.0,
+          0,
+          1791.0
+        ],
+        "page_to_original": [
+          0,
+          -1.0,
+          1791,
+          1.0,
+          0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-05/original.jpg",
+      "width": 1791,
+      "height": 1790,
+      "sha256": "03f224a4505b47f6fdf3efd496078358498d93eaf86a984cf7ab4d7093fe39e7"
+    }
+  },
+  {
+    "id": "img-06",
+    "filename": "PlaqueOff_2.jpg",
+    "reason": "회전된 학술 인용문과 그래프",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-06/p1.jpg",
+        "width": 2675,
+        "height": 2266,
+        "sha256": "35e308300abeb607c52a6b35cff645eaed1f730d689444e56718359183dd1ee1",
+        "rotation_ccw": 90,
+        "crop_rotated": [
+          0,
+          0,
+          2675,
+          2266
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          0,
+          1.0,
+          0.0,
+          -1.0,
+          0,
+          2266.0
+        ],
+        "page_to_original": [
+          0,
+          -1.0,
+          2266,
+          1.0,
+          0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-06/original.jpg",
+      "width": 2266,
+      "height": 2675,
+      "sha256": "990d6c9363ff27e71ac922c7e537c20b6f61bbf66ae13e2a47bed7a8b0f63344"
+    }
+  },
+  {
+    "id": "img-07",
+    "filename": "경기도 펫산업_7.jpg",
+    "reason": "두 업체가 나란히 실린 책자 펼침면",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-07/p1.jpg",
+        "width": 1334,
+        "height": 2022,
+        "sha256": "062a8a5653f30b69183aa24d36fadfd877bd975bb3d384d33b6eddfa24c2914f",
+        "rotation_ccw": 0,
+        "crop_rotated": [
+          0,
+          0,
+          1334,
+          2022
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          1.0,
+          0,
+          0.0,
+          0,
+          1.0,
+          0.0
+        ],
+        "page_to_original": [
+          1.0,
+          0,
+          0,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "id": "p2",
+        "path": "assets/images/img-07/p2.jpg",
+        "width": 1335,
+        "height": 2022,
+        "sha256": "c3970b6adebc6b807e8f4ce79e97490c07dfa1bf834670b8d704a0740ea4e5b9",
+        "rotation_ccw": 0,
+        "crop_rotated": [
+          1334,
+          0,
+          2669,
+          2022
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          1.0,
+          0,
+          -1334.0,
+          0,
+          1.0,
+          0.0
+        ],
+        "page_to_original": [
+          1.0,
+          0,
+          1334,
+          0,
+          1.0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-07/original.jpg",
+      "width": 2669,
+      "height": 2022,
+      "sha256": "d5ee2b18c9952a7ea6e4090bf8632206ad5d2b881d0b620e6cf80188ea437a53"
+    }
+  },
+  {
+    "id": "img-08",
+    "filename": "미니 어덜트 멸치.jpg",
+    "reason": "회전된 포장 표기와 제조·유통 관계",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-08/p1.jpg",
+        "width": 1153,
+        "height": 1712,
+        "sha256": "69eb95fa6ab44bf29a30116cb5a6412640efd0f555e675cd00d9f208cc7a2c66",
+        "rotation_ccw": 90,
+        "crop_rotated": [
+          0,
+          0,
+          1153,
+          1712
+        ],
+        "resize": [
+          1.0,
+          1.0
+        ],
+        "original_to_page": [
+          0,
+          1.0,
+          0.0,
+          -1.0,
+          0,
+          1712.0
+        ],
+        "page_to_original": [
+          0,
+          -1.0,
+          1712,
+          1.0,
+          0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-08/original.jpg",
+      "width": 1712,
+      "height": 1153,
+      "sha256": "d1ac03a808231303f8575c0043fc35d9a220cbff42c79d493f316f829429d94e"
+    }
+  },
+  {
+    "id": "img-09",
+    "filename": "트러스티푸드_2.jpg",
+    "reason": "회전된 제품 소개와 소형 한글 본문",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-09/p1.jpg",
+        "width": 3000,
+        "height": 1580,
+        "sha256": "c7d7eaf9e36bb0fce7a7acc41b049096bda2657fb879516da4776c8474bf5fad",
+        "rotation_ccw": 90,
+        "crop_rotated": [
+          0,
+          0,
+          3021,
+          1591
+        ],
+        "resize": [
+          0.9930486593843099,
+          0.9930861093651792
+        ],
+        "original_to_page": [
+          0,
+          0.9930486593843099,
+          0.0,
+          -0.9930861093651792,
+          0,
+          1580.0
+        ],
+        "page_to_original": [
+          0,
+          -1.0069620253164557,
+          1591,
+          1.007,
+          0,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-09/original.jpg",
+      "width": 1591,
+      "height": 3021,
+      "sha256": "4e6444a00f30609d005c478e08d2b7bc400faec8129d0b1419b812d9e8886500"
+    }
+  },
+  {
+    "id": "img-10",
+    "filename": "해피팡팡_2.jpg",
+    "reason": "업체 연혁과 후원 활동 사진",
+    "pages": [
+      {
+        "id": "p1",
+        "path": "assets/images/img-10/p1.jpg",
+        "width": 3000,
+        "height": 1292,
+        "sha256": "55618fd38c7adfdc64935de0f7375e1b3ea4c6948fcb103c1ebddd00454389f2",
+        "rotation_ccw": 0,
+        "crop_rotated": [
+          0,
+          0,
+          3468,
+          1494
+        ],
+        "resize": [
+          0.8650519031141869,
+          0.8647925033467202
+        ],
+        "original_to_page": [
+          0.8650519031141869,
+          0,
+          0.0,
+          0,
+          0.8647925033467202,
+          0.0
+        ],
+        "page_to_original": [
+          1.156,
+          0,
+          0,
+          0,
+          1.1563467492260062,
+          0
+        ]
+      }
+    ],
+    "original": {
+      "path": "assets/images/img-10/original.jpg",
+      "width": 3468,
+      "height": 1494,
+      "sha256": "7df3323a70c0c46a8fee162961876f129c71ed5477faa3f64de6078230a8c7c5"
+    }
+  }
+]

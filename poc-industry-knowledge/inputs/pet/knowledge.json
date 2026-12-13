@@ -1,0 +1,4716 @@
+{
+  "entities": [
+    {
+      "id": "actor-co-b7303691c058",
+      "group_id": "co-b7303691c058",
+      "name": "(주)밀레펫",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-f061249d119a",
+      "group_id": "co-f061249d119a",
+      "name": "(주)비비엘",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-36da0d71a314",
+      "group_id": "co-36da0d71a314",
+      "name": "ACTIVEPET",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-a1856c6f1c72",
+      "group_id": "co-a1856c6f1c72",
+      "name": "ARK 아크보호소",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-9c68b544c41c",
+      "group_id": "co-9c68b544c41c",
+      "name": "CROFF",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-db98452dea4a",
+      "group_id": "co-db98452dea4a",
+      "name": "DOLCEPET",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-c1299854f2b2",
+      "group_id": "co-c1299854f2b2",
+      "name": "DOS",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-10bbe0b9dc25",
+      "group_id": "co-10bbe0b9dc25",
+      "name": "FOKWOW",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-efbe2d82e6e5",
+      "group_id": "co-efbe2d82e6e5",
+      "name": "GAEPAN",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-67a7743cdaba",
+      "group_id": "co-67a7743cdaba",
+      "name": "Heritage",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-006f7b7db834",
+      "group_id": "co-006f7b7db834",
+      "name": "HiBiO",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-65ab629ce21d",
+      "group_id": "co-65ab629ce21d",
+      "name": "ILEX",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-48c5e1d53055",
+      "group_id": "co-48c5e1d53055",
+      "name": "LEFU",
+      "kind": "company"
+    },
+    {
+      "id": "actor-co-1be7bd7d0f6f",
+      "group_id": "co-1be7bd7d0f6f",
+      "name": "Lullpaws",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-f698b953921b",
+      "group_id": "co-f698b953921b",
+      "name": "Monge",
+      "kind": "brand"
+    },
+    {
+      "id": "actor-co-9db72ef16d60",
+      "group_id": "co-9db72ef16d60",
+      "name": "Nature's Protection",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-b95a2b4b133f",
+      "group_id": "co-b95a2b4b133f",
+      "name": "PEALTH",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-12b071b1b6ae",
+      "group_id": "co-12b071b1b6ae",
+      "name": "PENGINEER",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-2bfb4f9904f7",
+      "group_id": "co-2bfb4f9904f7",
+      "name": "Pet 360",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-d5b6157025b0",
+      "group_id": "co-d5b6157025b0",
+      "name": "PET FAIR ASIA",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-a3e17bcb1df7",
+      "group_id": "co-a3e17bcb1df7",
+      "name": "Petmaeul",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-61b4d86da422",
+      "group_id": "co-61b4d86da422",
+      "name": "PlaqueOff",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-c56f3bc5fd70",
+      "group_id": "co-c56f3bc5fd70",
+      "name": "POFi",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-c32585352611",
+      "group_id": "co-c32585352611",
+      "name": "Pongo",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-3ef3bebda7e1",
+      "group_id": "co-3ef3bebda7e1",
+      "name": "Poseion",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-aeb9543f9535",
+      "group_id": "co-aeb9543f9535",
+      "name": "SHAKEAT",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-4ff67c8eb4a6",
+      "group_id": "co-4ff67c8eb4a6",
+      "name": "SINOFIZ",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-4e6750b2ca08",
+      "group_id": "co-4e6750b2ca08",
+      "name": "Smack",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-a104c9881012",
+      "group_id": "co-a104c9881012",
+      "name": "Sposable",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-73e966eb1b19",
+      "group_id": "co-73e966eb1b19",
+      "name": "Symply",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-f026d61b4d15",
+      "group_id": "co-f026d61b4d15",
+      "name": "VITAL PET SOUND CARE",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-c47fbc5d87a1",
+      "group_id": "co-c47fbc5d87a1",
+      "name": "WEAR",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-cc61fa8a5692",
+      "group_id": "co-cc61fa8a5692",
+      "name": "Zesty Paws",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-286c4a197f0d",
+      "group_id": "co-286c4a197f0d",
+      "name": "ZIWI",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-74c96433204e",
+      "group_id": "co-74c96433204e",
+      "name": "개따뜨텍",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-da3365c5c556",
+      "group_id": "co-da3365c5c556",
+      "name": "개순이상점 Gaesooni Shop",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-04076a8fea86",
+      "group_id": "co-04076a8fea86",
+      "name": "나투어리베",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-eaa032d203b8",
+      "group_id": "co-eaa032d203b8",
+      "name": "누리달빛 Nuridalbit",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-615f6543fe74",
+      "group_id": "co-615f6543fe74",
+      "name": "니치039",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-6c99289ce941",
+      "group_id": "co-6c99289ce941",
+      "name": "달인테크",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-99230cb1bad3",
+      "group_id": "co-99230cb1bad3",
+      "name": "댕스소셜클럽 Thanks! Social Club",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-c1e1d84f0d9b",
+      "group_id": "co-c1e1d84f0d9b",
+      "name": "도그바겐 DOGBAGEN.CO.LTD",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-62f2e04afd42",
+      "group_id": "co-62f2e04afd42",
+      "name": "디니어 D.NEAR",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-bf6cebb8bd9a",
+      "group_id": "co-bf6cebb8bd9a",
+      "name": "디코다 유니버스",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-6be501273692",
+      "group_id": "co-6be501273692",
+      "name": "레이앤이본",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-e6700454d01f",
+      "group_id": "co-e6700454d01f",
+      "name": "루미펫 Lumipet",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-9aa8c8755561",
+      "group_id": "co-9aa8c8755561",
+      "name": "리듬앤프렌즈",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-0d149033ef8c",
+      "group_id": "co-0d149033ef8c",
+      "name": "마이티펫 Mighty Pet",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-0b5f661e8e45",
+      "group_id": "co-0b5f661e8e45",
+      "name": "마이펫 닥터",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-928f3b7d32ff",
+      "group_id": "co-928f3b7d32ff",
+      "name": "매기앤보",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-ec59fc09a6e4",
+      "group_id": "co-ec59fc09a6e4",
+      "name": "매직캔",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-ccf528b39622",
+      "group_id": "co-ccf528b39622",
+      "name": "메가주",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-b2d1d136f3ff",
+      "group_id": "co-b2d1d136f3ff",
+      "name": "명수무강",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-ada60c002af3",
+      "group_id": "co-ada60c002af3",
+      "name": "미미백",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-248f824bde1f",
+      "group_id": "co-248f824bde1f",
+      "name": "바이옴 프로젝트",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-ed37d8b6cf40",
+      "group_id": "co-ed37d8b6cf40",
+      "name": "보폭",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-3efc248438c8",
+      "group_id": "co-3efc248438c8",
+      "name": "브릿지독 BRIDGE.DOG",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-f04fffbbae27",
+      "group_id": "co-f04fffbbae27",
+      "name": "세이프웨이모어 SAFEWAY MORE",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-45860756c4a0",
+      "group_id": "co-45860756c4a0",
+      "name": "아르밀 ARMEAL",
+      "kind": "brand"
+    },
+    {
+      "id": "actor-co-ec638750d973",
+      "group_id": "co-ec638750d973",
+      "name": "아인솝",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-5ed476c10ad7",
+      "group_id": "co-5ed476c10ad7",
+      "name": "안다찌 AnDazzi",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-5fdbafeb1e52",
+      "group_id": "co-5fdbafeb1e52",
+      "name": "앱스퍼 퍼캐쳐",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-452583eb25b3",
+      "group_id": "co-452583eb25b3",
+      "name": "어즈 Audz",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-72f47f9be737",
+      "group_id": "co-72f47f9be737",
+      "name": "엑소바이오핏",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-d7169b54ce6a",
+      "group_id": "co-d7169b54ce6a",
+      "name": "완스파파 wanspapa",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-315f5b15af43",
+      "group_id": "co-315f5b15af43",
+      "name": "원더폴드",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-3951efd30b5c",
+      "group_id": "co-3951efd30b5c",
+      "name": "이노트 INOT CO.,LTD",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-658fb72b0e6d",
+      "group_id": "co-658fb72b0e6d",
+      "name": "제로츄 ZERO-CHU",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-e62cd4984a47",
+      "group_id": "co-e62cd4984a47",
+      "name": "집밥특식",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-9a5b5059706b",
+      "group_id": "co-9a5b5059706b",
+      "name": "커성",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-1f0b48671854",
+      "group_id": "co-1f0b48671854",
+      "name": "케어사이드",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-7bac667867a1",
+      "group_id": "co-7bac667867a1",
+      "name": "켄코케어",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-710a0b9cf39a",
+      "group_id": "co-710a0b9cf39a",
+      "name": "코너파크 konerpark",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-3200a02e335e",
+      "group_id": "co-3200a02e335e",
+      "name": "킹콩샤워",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-3e87da816d13",
+      "group_id": "co-3e87da816d13",
+      "name": "트러스티푸드",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-7a854df27518",
+      "group_id": "co-7a854df27518",
+      "name": "페토세라",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-4704f3b19d55",
+      "group_id": "co-4704f3b19d55",
+      "name": "펫 라이트 PET LYTE",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-edc7922f4b0b",
+      "group_id": "co-edc7922f4b0b",
+      "name": "펫튼",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-c7308813fe4e",
+      "group_id": "co-c7308813fe4e",
+      "name": "프라이멀",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-60ba8d414c1f",
+      "group_id": "co-60ba8d414c1f",
+      "name": "플루피 데이즈 PLUFFY DAYS",
+      "kind": "actor"
+    },
+    {
+      "id": "actor-co-942bef99edce",
+      "group_id": "co-942bef99edce",
+      "name": "해피팡팡",
+      "kind": "actor"
+    },
+    {
+      "id": "armeal-operator-other",
+      "group_id": "co-45860756c4a0",
+      "name": "주식회사 더펫플레이스",
+      "kind": "company"
+    },
+    {
+      "id": "monge-2017-other",
+      "group_id": "co-f698b953921b",
+      "name": "밀레펫",
+      "kind": "company"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "oem",
+      "name": "주문자 위탁 생산",
+      "aliases": [
+        "OEM",
+        "Original Equipment Manufacturing",
+        "위탁생산"
+      ],
+      "kind": "term",
+      "context": "주문자 설계",
+      "definition": "주문자가 사양을 정하는 맥락의 위탁생산. 제조사가 설계까지 맡는 ODM과 구분한다.",
+      "source_ids": [
+        "krei"
+      ],
+      "related": [
+        "odm",
+        "contract"
+      ],
+      "broader": [
+        "contract"
+      ]
+    },
+    {
+      "id": "odm",
+      "name": "제조업자 설계 생산",
+      "aliases": [
+        "ODM",
+        "Original Design Manufacturing",
+        "제조업자설계생산"
+      ],
+      "kind": "term",
+      "context": "제조사 설계",
+      "definition": "펫푸드 제조사가 제품 개발과 설계에 참여해 유통사 등에 공급하는 방식이다.",
+      "source_ids": [
+        "krei"
+      ],
+      "related": [
+        "oem",
+        "formula"
+      ],
+      "broader": [
+        "contract"
+      ]
+    },
+    {
+      "id": "contract",
+      "name": "위탁 생산 일반",
+      "aliases": [
+        "외주 생산"
+      ],
+      "kind": "term",
+      "context": "2023년 국내 펫푸드 제조·위탁생산 조사",
+      "definition": "펫푸드 생산 공정 일부나 전부를 외부 제조사에 맡기는 상위 개념이다.",
+      "source_ids": [
+        "krei"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "private-label",
+      "name": "자체 상표 상품",
+      "aliases": [
+        "Private label",
+        "PB상품"
+      ],
+      "kind": "term",
+      "context": "해당 제조사 자체 서비스",
+      "definition": "다른 제조사가 생산해도 판매자의 상표로 출시하는 상품이다. 설계 주체는 따로 확인한다.",
+      "source_ids": [
+        "united"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "formula",
+      "name": "배합 설계",
+      "aliases": [
+        "recipe development",
+        "레시피 개발"
+      ],
+      "kind": "term",
+      "context": "해당 제조사 자체 서비스",
+      "definition": "위탁 개발에서 원료와 배합을 제품 목표에 맞추는 일이다.",
+      "source_ids": [
+        "united"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "packaging",
+      "name": "포장 개발",
+      "aliases": [
+        "packaging development"
+      ],
+      "kind": "term",
+      "context": "해당 제조사 자체 서비스",
+      "definition": "제품 배합 확정 후 용기·포장 형태와 공급 일정을 구체화하는 일이다.",
+      "source_ids": [
+        "united"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "dry",
+      "name": "건식 사료",
+      "aliases": [
+        "dry food",
+        "건사료"
+      ],
+      "kind": "term",
+      "context": "해당 제조사 자체 서비스",
+      "definition": "제품 맞춤 생산에서 수분이 낮은 형태로 분류한 먹이다.",
+      "source_ids": [
+        "united"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "wet",
+      "name": "습식 사료",
+      "aliases": [
+        "wet food",
+        "습식사료"
+      ],
+      "kind": "term",
+      "context": "해당 제조사 자체 서비스",
+      "definition": "맞춤 생산에서 수분이 많은 제형의 먹이다. 영양 충족 여부는 별도다.",
+      "source_ids": [
+        "united"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "treat",
+      "name": "간식",
+      "aliases": [
+        "treat",
+        "트릿"
+      ],
+      "kind": "term",
+      "context": "미국 소비자 표시 안내",
+      "definition": "주로 보상용으로 주는 먹이로 주식과 영양 목적이 다르다.",
+      "source_ids": [
+        "aafco"
+      ],
+      "related": [
+        "chew"
+      ],
+      "broader": []
+    },
+    {
+      "id": "chew",
+      "name": "씹는 제품",
+      "aliases": [
+        "chew",
+        "츄"
+      ],
+      "kind": "term",
+      "context": "미국 소비자 표시 안내",
+      "definition": "씹는 용도의 반려동물 제품이며 소재·용도에 따라 식품 여부가 달라진다.",
+      "source_ids": [
+        "aafco"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "balanced",
+      "name": "완전·균형 영양",
+      "aliases": [
+        "complete and balanced nutrition"
+      ],
+      "kind": "term",
+      "context": "미국 소비자 표시 안내",
+      "definition": "미국 반려동물 먹이 표시에서 식사 전체가 충족해야 할 영양을 가리킨다.",
+      "source_ids": [
+        "aafco"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "pet-food",
+      "name": "펫푸드",
+      "aliases": [
+        "pet food",
+        "반려동물 식품"
+      ],
+      "kind": "term",
+      "context": "미국 반려동물 소비 분류",
+      "definition": "반려동물에게 급여하는 먹이의 산업 분류다.",
+      "source_ids": [
+        "appa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "grooming",
+      "name": "미용 관리",
+      "aliases": [
+        "grooming",
+        "그루밍"
+      ],
+      "kind": "term",
+      "context": "미국 반려동물 소비 분류",
+      "definition": "서비스 분류에서는 털과 외모 등을 관리하는 행위를 뜻한다. 관리용품과 구분한다.",
+      "source_ids": [
+        "appa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "boarding",
+      "name": "위탁 돌봄",
+      "aliases": [
+        "boarding",
+        "펫 보딩"
+      ],
+      "kind": "term",
+      "context": "미국 반려동물 소비 분류",
+      "definition": "서비스 제공처가 일정 기간 반려동물을 맡아 돌본다.",
+      "source_ids": [
+        "appa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "sitting",
+      "name": "펫시팅",
+      "aliases": [
+        "pet sitting",
+        "펫 시팅"
+      ],
+      "kind": "term",
+      "context": "미국 반려동물 소비 분류",
+      "definition": "보호자 대신 동물을 돌보는 서비스로 장소와 시간은 계약에 따라 다르다.",
+      "source_ids": [
+        "appa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "supplies",
+      "name": "반려동물 용품",
+      "aliases": [
+        "pet supplies",
+        "펫 용품"
+      ],
+      "kind": "term",
+      "context": "미국 반려동물 소비 분류",
+      "definition": "동물의 생활과 관리에 쓰는 물품의 유통 분류다.",
+      "source_ids": [
+        "appa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "retailer",
+      "name": "소매업자",
+      "aliases": [
+        "retailer",
+        "소매상"
+      ],
+      "kind": "term",
+      "context": "미국 펫 산업 박람회 소매업자 안내",
+      "definition": "반려동물 제품을 최종 구매자에게 판매하는 사업자다.",
+      "source_ids": [
+        "expo-retail"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "buyer",
+      "name": "상품 구매 담당자",
+      "aliases": [
+        "buyer",
+        "바이어"
+      ],
+      "kind": "term",
+      "context": "미국 펫 산업 박람회 소매업자 안내",
+      "definition": "판매할 제품을 선별하고 구매를 검토하는 박람회 방문자 역할이다.",
+      "source_ids": [
+        "expo-retail"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "distributor",
+      "name": "유통사",
+      "aliases": [
+        "distributor",
+        "유통업체"
+      ],
+      "kind": "term",
+      "context": "미국 펫 산업 박람회 유통사 안내",
+      "definition": "제조사·브랜드의 상품을 소매 판매망에 연결하는 사업자다.",
+      "source_ids": [
+        "expo-dist"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "exhibitor",
+      "name": "출전 업체",
+      "aliases": [
+        "exhibitor",
+        "전시 참가업체"
+      ],
+      "kind": "term",
+      "context": "미국 펫 산업 박람회 유통사 안내",
+      "definition": "박람회에서 제품이나 서비스를 전시하는 주체다. 법인명과 전시명은 다를 수 있다.",
+      "source_ids": [
+        "expo-dist"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "booth",
+      "name": "부스 번호",
+      "aliases": [
+        "부스번호",
+        "booth number"
+      ],
+      "kind": "term",
+      "context": "2026년 일산 시즌2 회차",
+      "definition": "해당 박람회 회차에서 전시 위치를 가리킨다. 영구적인 업체 번호와 구분한다.",
+      "source_ids": [
+        "megazoo"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "inbound",
+      "name": "입고 물류",
+      "aliases": [
+        "inbound distribution"
+      ],
+      "kind": "term",
+      "context": "영국 식품·펫 영양 등 복수 사업부",
+      "definition": "공급처에서 물류 거점까지 제품이 들어오는 과정이다.",
+      "source_ids": [
+        "dhl"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "outbound",
+      "name": "출고 물류",
+      "aliases": [
+        "outbound distribution"
+      ],
+      "kind": "term",
+      "context": "영국 식품·펫 영양 등 복수 사업부",
+      "definition": "물류 거점에서 다음 판매처나 고객에게 제품이 나가는 과정이다.",
+      "source_ids": [
+        "dhl"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "warehouse",
+      "name": "물류센터",
+      "aliases": [
+        "warehousing facility"
+      ],
+      "kind": "term",
+      "context": "영국 식품·펫 영양 등 복수 사업부",
+      "definition": "여러 상품을 보관하고 입고와 출고를 관리하는 거점이다.",
+      "source_ids": [
+        "dhl"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "exclusive",
+      "name": "독점 계약",
+      "aliases": [
+        "독점계약"
+      ],
+      "kind": "term",
+      "context": "국내 유통사 스스로 밝힌 과거 계약",
+      "definition": "정해진 범위와 기간 동안 특정 상대에게 독점 조건을 두는 계약이다. 과거 기록만으로 현재 상태를 알 수 없다.",
+      "source_ids": [
+        "monge"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "bowl",
+      "name": "반려동물 식기",
+      "aliases": [
+        "pet bowl",
+        "급여 그릇"
+      ],
+      "kind": "term",
+      "context": "반려동물 급여",
+      "definition": "사료나 물을 담아 주는 그릇이다. 받침대의 재질·세척 조건은 별도다.",
+      "source_ids": [
+        "cdc"
+      ],
+      "related": [
+        "scoop"
+      ],
+      "broader": []
+    },
+    {
+      "id": "dishwasher",
+      "name": "식기세척기 사용 적합",
+      "aliases": [
+        "dishwasher-safe",
+        "식기세척기 사용 가능"
+      ],
+      "kind": "term",
+      "context": "미국 가정의 반려동물 식기 관리 안내",
+      "definition": "표시된 품목을 식기세척기로 세척할 수 있다는 뜻이다. 부속품까지 자동 적용되지 않는다.",
+      "source_ids": [
+        "cdc"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "cleaning",
+      "name": "세척",
+      "aliases": [
+        "cleaning"
+      ],
+      "kind": "term",
+      "context": "미국 가정의 반려동물 식기 관리 안내",
+      "definition": "사용한 식기나 장난감에서 오염을 씻어내는 과정이다.",
+      "source_ids": [
+        "cdc"
+      ],
+      "related": [
+        "disinfection"
+      ],
+      "broader": []
+    },
+    {
+      "id": "disinfection",
+      "name": "소독",
+      "aliases": [
+        "disinfecting"
+      ],
+      "kind": "term",
+      "context": "미국 가정의 반려동물 식기 관리 안내",
+      "definition": "미생물 관리를 위한 위생 처리로 일상적인 세척과 구분한다.",
+      "source_ids": [
+        "cdc"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "scoop",
+      "name": "사료 스쿱",
+      "aliases": [
+        "food scoop",
+        "사료용 계량 스푼"
+      ],
+      "kind": "term",
+      "context": "미국 가정 반려동물 급여 용품 안내",
+      "definition": "사료를 덜어 내는 도구다. 반려동물에게 직접 급여하는 그릇과 용도를 구별한다.",
+      "source_ids": [
+        "fda"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "collection",
+      "name": "공동 컬렉션",
+      "aliases": [
+        "협업 라인"
+      ],
+      "kind": "term",
+      "context": "미국 아웃도어 반려견 용품",
+      "definition": "두 브랜드가 함께 기획해 내놓는 상품 묶음이다.",
+      "source_ids": [
+        "petco"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "travel",
+      "name": "반려견 여행용품",
+      "aliases": [
+        "dog travel gear"
+      ],
+      "kind": "term",
+      "context": "미국 아웃도어 반려견 용품",
+      "definition": "이동이나 야외 활동에 쓰는 반려견 용품군이다.",
+      "source_ids": [
+        "petco"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "vohc-council",
+      "name": "미국 수의구강보건협의회",
+      "aliases": [
+        "VOHC",
+        "Veterinary Oral Health Council"
+      ],
+      "kind": "term",
+      "context": "VOHC 구강 제품 심사 제도",
+      "definition": "구강관리 제품 자료를 심사해 표시를 부여하는 단체다.",
+      "source_ids": [
+        "vohc"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "plaque",
+      "name": "치태",
+      "aliases": [
+        "plaque",
+        "플라그"
+      ],
+      "kind": "term",
+      "context": "VOHC 구강 제품 심사 제도",
+      "definition": "치아 표면의 막으로 구강관리 제품의 평가 대상이다.",
+      "source_ids": [
+        "vohc"
+      ],
+      "related": [
+        "tartar"
+      ],
+      "broader": []
+    },
+    {
+      "id": "tartar",
+      "name": "치석",
+      "aliases": [
+        "tartar",
+        "calculus"
+      ],
+      "kind": "term",
+      "context": "VOHC 구강 제품 심사 제도",
+      "definition": "구강 평가에서 치태와 따로 측정하는 침착물이다. 두 영어 표현은 같은 맥락에서 사용된다.",
+      "source_ids": [
+        "vohc"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "sponsor",
+      "name": "제품 시험 의뢰 주체",
+      "aliases": [
+        "product sponsor"
+      ],
+      "kind": "term",
+      "context": "VOHC 구강 제품 심사 제도",
+      "definition": "VOHC 맥락에서 제품과 시험 재원을 마련하고 심사를 신청하는 제조·판매사다.",
+      "source_ids": [
+        "vohc"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "seal",
+      "name": "구강관리 심사 표시",
+      "aliases": [
+        "VOHC Accepted Seal"
+      ],
+      "kind": "term",
+      "context": "VOHC 제도",
+      "definition": "VOHC의 심사를 거친 특정 제품과 평가 항목에 적용되는 표시다.",
+      "source_ids": [
+        "vohc"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "size",
+      "name": "제품 규격",
+      "aliases": [
+        "product size"
+      ],
+      "kind": "term",
+      "context": "VOHC 제품군 심사 안내",
+      "definition": "제품군 검토에서 개별 제품의 크기를 뜻한다. 사용하는 반려견의 크기와 구분한다.",
+      "source_ids": [
+        "vohc-size"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "weight",
+      "name": "대상 체중 범위",
+      "aliases": [
+        "body weight range"
+      ],
+      "kind": "term",
+      "context": "VOHC 제품군 심사 안내",
+      "definition": "제품이 대상으로 하는 반려견의 체중 구간이다.",
+      "source_ids": [
+        "vohc-size"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "supplement",
+      "name": "반려견 보충제",
+      "aliases": [
+        "dog supplement"
+      ],
+      "kind": "term",
+      "context": "미국 보충제 소매 입점 발표",
+      "definition": "반려견의 영양·일상 관리를 보조하는 상품 분류다. 효능 판정과는 별개다.",
+      "source_ids": [
+        "wuffes"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "insurance",
+      "name": "반려동물 보험",
+      "aliases": [
+        "pet insurance",
+        "펫보험"
+      ],
+      "kind": "term",
+      "context": "미국 펫 건강 서비스 출시 발표",
+      "definition": "약정한 반려동물 진료비 등의 위험을 보장하는 상품으로 관리 서비스와 구분한다.",
+      "source_ids": [
+        "chewy"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "cadr",
+      "name": "청정 공기 공급률",
+      "aliases": [
+        "CADR",
+        "Clean Air Delivery Rate"
+      ],
+      "kind": "term",
+      "context": "미국 가정용 공기청정 기기 안내",
+      "definition": "가정용 공기청정기의 입자 제거 성능을 공기 공급량으로 나타내는 지표다. 냄새 제거 지표와 구분한다.",
+      "source_ids": [
+        "epa"
+      ],
+      "related": [
+        "hepa",
+        "particle"
+      ],
+      "broader": []
+    },
+    {
+      "id": "hepa",
+      "name": "고효율 미립자 필터",
+      "aliases": [
+        "HEPA",
+        "High Efficiency Particulate Air",
+        "헤파 필터"
+      ],
+      "kind": "term",
+      "context": "미국 가정용 공기청정 기기 안내",
+      "definition": "공기 중 입자를 걸러내는 고효율 필터다.",
+      "source_ids": [
+        "epa"
+      ],
+      "related": [
+        "carbon",
+        "particle"
+      ],
+      "broader": []
+    },
+    {
+      "id": "carbon",
+      "name": "활성탄 필터",
+      "aliases": [
+        "activated carbon filter"
+      ],
+      "kind": "term",
+      "context": "미국 가정용 공기청정 기기 안내",
+      "definition": "공기 중 일부 기체를 흡착하도록 설계한 필터다.",
+      "source_ids": [
+        "epa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "particle",
+      "name": "입자 여과",
+      "aliases": [
+        "particle filtration"
+      ],
+      "kind": "term",
+      "context": "미국 가정용 공기청정 기기 안내",
+      "definition": "공기 중에 떠 있는 입자를 걸러내는 방식이다.",
+      "source_ids": [
+        "epa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "gas",
+      "name": "가스 여과",
+      "aliases": [
+        "gas filtration"
+      ],
+      "kind": "term",
+      "context": "미국 가정용 공기청정 기기 안내",
+      "definition": "공기 중 특정 기체를 제거하는 방식으로 입자 여과와 원리가 다르다.",
+      "source_ids": [
+        "epa"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "sig",
+      "name": "블루투스 기술 단체",
+      "aliases": [
+        "Bluetooth SIG",
+        "Bluetooth Special Interest Group"
+      ],
+      "kind": "term",
+      "context": "Bluetooth 제품 자격 확인 절차",
+      "definition": "Bluetooth 제품 자격 절차를 운영하는 단체다.",
+      "source_ids": [
+        "bt"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "qualify",
+      "name": "블루투스 자격 확인",
+      "aliases": [
+        "Bluetooth Qualification"
+      ],
+      "kind": "term",
+      "context": "Bluetooth 제품 자격 확인 절차",
+      "definition": "출시 제품이 Bluetooth의 정해진 자격 절차를 거쳤는지 확인하는 일이다.",
+      "source_ids": [
+        "bt"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "monitor",
+      "name": "펫 모니터링",
+      "aliases": [
+        "반려동물 모니터링"
+      ],
+      "kind": "term",
+      "context": "한국 펫 가전 판매 플랫폼 사례",
+      "definition": "연결 기기로 반려동물 상태를 원격에서 확인하는 기능이다.",
+      "source_ids": [
+        "samsung"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "connected",
+      "name": "스마트 펫 가전",
+      "aliases": [
+        "연결형 펫 가전"
+      ],
+      "kind": "term",
+      "context": "한국 펫 가전 판매 플랫폼 사례",
+      "definition": "앱과 네트워크에 연결해 관리 기능을 제공하는 반려동물용 가전이다.",
+      "source_ids": [
+        "samsung"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "petfam",
+      "name": "펫팸족",
+      "aliases": [
+        "펫팸"
+      ],
+      "kind": "term",
+      "context": "한국 펫 가전 판매 플랫폼 사례",
+      "definition": "반려동물을 가족으로 여기는 사람을 부르는 소비자·마케팅 표현이다. 업계의 공식 참가 분류로 쓰지 않는다.",
+      "source_ids": [
+        "samsung"
+      ],
+      "related": [],
+      "broader": []
+    },
+    {
+      "id": "role-co-b7303691c058",
+      "name": "판매원",
+      "kind": "role",
+      "group_id": "co-b7303691c058",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-b7303691c058",
+      "name": "판매원",
+      "kind": "product",
+      "group_id": "co-b7303691c058",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-f061249d119a",
+      "name": "수입원",
+      "kind": "role",
+      "group_id": "co-f061249d119a",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-f061249d119a",
+      "name": "사료 수입원",
+      "kind": "product",
+      "group_id": "co-f061249d119a",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-36da0d71a314",
+      "name": "간식 브랜드",
+      "kind": "role",
+      "group_id": "co-36da0d71a314",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-36da0d71a314",
+      "name": "프리미엄 펫푸드 브랜드",
+      "kind": "product",
+      "group_id": "co-36da0d71a314",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-a1856c6f1c72",
+      "name": "보호소",
+      "kind": "role",
+      "group_id": "co-a1856c6f1c72",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "id": "role-product-co-a1856c6f1c72",
+      "name": "구조된 동물의 치료·돌봄, 사회화, 입양/임시보호 연결, 해외 입양 준비 지원",
+      "kind": "product",
+      "group_id": "co-a1856c6f1c72",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "id": "role-co-9c68b544c41c",
+      "name": "사료 브랜드",
+      "kind": "role",
+      "group_id": "co-9c68b544c41c",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-9c68b544c41c",
+      "name": "SC코리아법인이 설립한 프리미엄 악어 원육 단백 사료 브랜드",
+      "kind": "product",
+      "group_id": "co-9c68b544c41c",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-db98452dea4a",
+      "name": "상품 기획",
+      "kind": "role",
+      "group_id": "co-db98452dea4a",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-db98452dea4a",
+      "name": "반려동물용 쿠션·가방·배변봉투 등 상품 기획/브랜딩, 제품별 사이즈·소재·사용성 안내",
+      "kind": "product",
+      "group_id": "co-db98452dea4a",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-c1299854f2b2",
+      "name": "구강용품 소개",
+      "kind": "role",
+      "group_id": "co-c1299854f2b2",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-c1299854f2b2",
+      "name": "반려동물용 칫솔",
+      "kind": "product",
+      "group_id": "co-c1299854f2b2",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-10bbe0b9dc25",
+      "name": "신발 브랜드 소개",
+      "kind": "role",
+      "group_id": "co-10bbe0b9dc25",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-10bbe0b9dc25",
+      "name": "반려견 신발 브랜드/제조 소개 자료",
+      "kind": "product",
+      "group_id": "co-10bbe0b9dc25",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-efbe2d82e6e5",
+      "name": "스마트 베드 브랜드",
+      "kind": "role",
+      "group_id": "co-efbe2d82e6e5",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-efbe2d82e6e5",
+      "name": "반려동물용 스마트 헬스케어 솔루션/스마트 펫 베드 브랜드",
+      "kind": "product",
+      "group_id": "co-efbe2d82e6e5",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-67a7743cdaba",
+      "name": "의류 소개",
+      "kind": "role",
+      "group_id": "co-67a7743cdaba",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-67a7743cdaba",
+      "name": "반려견용 캐시미어 의류",
+      "kind": "product",
+      "group_id": "co-67a7743cdaba",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-006f7b7db834",
+      "name": "간식 소개",
+      "kind": "role",
+      "group_id": "co-006f7b7db834",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-006f7b7db834",
+      "name": "반려동물 간식",
+      "kind": "product",
+      "group_id": "co-006f7b7db834",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-65ab629ce21d",
+      "name": "그루밍 제품 소개",
+      "kind": "role",
+      "group_id": "co-65ab629ce21d",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-65ab629ce21d",
+      "name": "반려동물 그루밍·케어 제품과 스파 시스템을 소개하는 카탈로그",
+      "kind": "product",
+      "group_id": "co-65ab629ce21d",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-48c5e1d53055",
+      "name": "맞춤 생산",
+      "kind": "role",
+      "group_id": "co-48c5e1d53055",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-48c5e1d53055",
+      "name": "OEM/ODM 맞춤 생산 가능",
+      "kind": "product",
+      "group_id": "co-48c5e1d53055",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-1be7bd7d0f6f",
+      "name": "수제작",
+      "kind": "role",
+      "group_id": "co-1be7bd7d0f6f",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-1be7bd7d0f6f",
+      "name": "제품 하나하나를 정성스럽게 수작업으로 제작",
+      "kind": "product",
+      "group_id": "co-1be7bd7d0f6f",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-f698b953921b",
+      "name": "사료 소개",
+      "kind": "role",
+      "group_id": "co-f698b953921b",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-f698b953921b",
+      "name": "반려견용 건식·습식·믹스피딩 사료 및 Bwild, Monoprotein, Natural Superpremium 라인",
+      "kind": "product",
+      "group_id": "co-f698b953921b",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-9db72ef16d60",
+      "name": "사료 소개",
+      "kind": "role",
+      "group_id": "co-9db72ef16d60",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-9db72ef16d60",
+      "name": "반려동물 사료(개·고양이용)",
+      "kind": "product",
+      "group_id": "co-9db72ef16d60",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-b95a2b4b133f",
+      "name": "제조·수출·유통",
+      "kind": "role",
+      "group_id": "co-b95a2b4b133f",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-b95a2b4b133f",
+      "name": "반려동물용 식품·용품 등의 제조, 수출, 유통",
+      "kind": "product",
+      "group_id": "co-b95a2b4b133f",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-12b071b1b6ae",
+      "name": "제품 설계",
+      "kind": "role",
+      "group_id": "co-12b071b1b6ae",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "id": "role-product-co-12b071b1b6ae",
+      "name": "반려견 체형에 맞춘 착용감 설계, 무게 분산 구조, 프레임리스 안전 이동, 광학설계 렌즈, 토릭 렌즈 적용, 7포인트 조절 스트랩, 발효 기반 소화효소 제품 개발",
+      "kind": "product",
+      "group_id": "co-12b071b1b6ae",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "id": "role-co-2bfb4f9904f7",
+      "name": "사료 공급",
+      "kind": "role",
+      "group_id": "co-2bfb4f9904f7",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-2bfb4f9904f7",
+      "name": "반려견·반려묘용 완전사료 프로그램을 제공하는 이탈리아 업체로 보임.",
+      "kind": "product",
+      "group_id": "co-2bfb4f9904f7",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-d5b6157025b0",
+      "name": "전시 서비스",
+      "kind": "role",
+      "group_id": "co-d5b6157025b0",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-d5b6157025b0",
+      "name": "전시회, 부스 예약, 광고 기회, 바이어 클럽, 공급(Supply)·수의(Veterinary) 관련 동시개최 쇼",
+      "kind": "product",
+      "group_id": "co-d5b6157025b0",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-a3e17bcb1df7",
+      "name": "세정용품 소개",
+      "kind": "role",
+      "group_id": "co-a3e17bcb1df7",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-a3e17bcb1df7",
+      "name": "워터리스 풋 클렌저",
+      "kind": "product",
+      "group_id": "co-a3e17bcb1df7",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-61b4d86da422",
+      "name": "구강관리 제품 소개",
+      "kind": "role",
+      "group_id": "co-61b4d86da422",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-61b4d86da422",
+      "name": "반려동물 구강관리 제품의 일상 급여형 관리 솔루션 제공",
+      "kind": "product",
+      "group_id": "co-61b4d86da422",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-c56f3bc5fd70",
+      "name": "산책용품 소개",
+      "kind": "role",
+      "group_id": "co-c56f3bc5fd70",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-c56f3bc5fd70",
+      "name": "반려동물 벌레 방지용 스프레이",
+      "kind": "product",
+      "group_id": "co-c56f3bc5fd70",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-c32585352611",
+      "name": "케어 기기 소개",
+      "kind": "role",
+      "group_id": "co-c32585352611",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-c32585352611",
+      "name": "반려동물용 프리미엄 케어룸",
+      "kind": "product",
+      "group_id": "co-c32585352611",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-3ef3bebda7e1",
+      "name": "샤워기 소개",
+      "kind": "role",
+      "group_id": "co-3ef3bebda7e1",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "id": "role-product-co-3ef3bebda7e1",
+      "name": "프리미엄 필터 샤워기 / 프리미엄 이온수 샤워기",
+      "kind": "product",
+      "group_id": "co-3ef3bebda7e1",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "id": "role-co-aeb9543f9535",
+      "name": "사료 소개",
+      "kind": "role",
+      "group_id": "co-aeb9543f9535",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-aeb9543f9535",
+      "name": "동결건조와 키블을 결합한 반려동물 사료",
+      "kind": "product",
+      "group_id": "co-aeb9543f9535",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-4ff67c8eb4a6",
+      "name": "모래 제조",
+      "kind": "role",
+      "group_id": "co-4ff67c8eb4a6",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-4ff67c8eb4a6",
+      "name": "반려묘용 고양이 모래(cat litter) 제조·연구·판매 일체형 그룹",
+      "kind": "product",
+      "group_id": "co-4ff67c8eb4a6",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-4e6750b2ca08",
+      "name": "건조 사료 소개",
+      "kind": "role",
+      "group_id": "co-4e6750b2ca08",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-4e6750b2ca08",
+      "name": "반려동물용 디하이드레이티드(건조) 사료/간식",
+      "kind": "product",
+      "group_id": "co-4e6750b2ca08",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-a104c9881012",
+      "name": "배변 패드 소개",
+      "kind": "role",
+      "group_id": "co-a104c9881012",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-a104c9881012",
+      "name": "Pet pads, Pet urine absorbent paper, Pet diapers, Pet wipes for dogs and cats, Pet disposable bath towel, Pet poop bags",
+      "kind": "product",
+      "group_id": "co-a104c9881012",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-73e966eb1b19",
+      "name": "사료 브랜드",
+      "kind": "role",
+      "group_id": "co-73e966eb1b19",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-73e966eb1b19",
+      "name": "2009년 영국에서 시작된 프리미엄 펫푸드 브랜드",
+      "kind": "product",
+      "group_id": "co-73e966eb1b19",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-f026d61b4d15",
+      "name": "소리 솔루션 소개",
+      "kind": "role",
+      "group_id": "co-f026d61b4d15",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-f026d61b4d15",
+      "name": "분리불안 완화용 소리 치료 솔루션",
+      "kind": "product",
+      "group_id": "co-f026d61b4d15",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-c47fbc5d87a1",
+      "name": "의류 맞춤 제작",
+      "kind": "role",
+      "group_id": "co-c47fbc5d87a1",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-c47fbc5d87a1",
+      "name": "커스텀 굿즈, 커스텀 메이드 의류/프린팅 의류",
+      "kind": "product",
+      "group_id": "co-c47fbc5d87a1",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-cc61fa8a5692",
+      "name": "보조 제품 소개",
+      "kind": "role",
+      "group_id": "co-cc61fa8a5692",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-cc61fa8a5692",
+      "name": "반려동물용 웰니스 츄 및 영양 보조 제품 제공",
+      "kind": "product",
+      "group_id": "co-cc61fa8a5692",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-286c4a197f0d",
+      "name": "사료 브랜드",
+      "kind": "role",
+      "group_id": "co-286c4a197f0d",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-286c4a197f0d",
+      "name": "뉴질랜드 원산의 스팀드라이 펫푸드 브랜드로, 반려견·반려묘용 제품을 제조·판매한다.",
+      "kind": "product",
+      "group_id": "co-286c4a197f0d",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-74c96433204e",
+      "name": "의류 소개",
+      "kind": "role",
+      "group_id": "co-74c96433204e",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-74c96433204e",
+      "name": "반려견용 발열 패딩(롱패딩, 숏패딩)",
+      "kind": "product",
+      "group_id": "co-74c96433204e",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-da3365c5c556",
+      "name": "생활용품 브랜드",
+      "kind": "role",
+      "group_id": "co-da3365c5c556",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-da3365c5c556",
+      "name": "프리미엄 펫 라이프스타일 브랜드이며, 브랜드 기획부터 상품 개발, 디자인, VMD, 공간 연출, 유통 운영까지 전 과정을 직접 수행함.",
+      "kind": "product",
+      "group_id": "co-da3365c5c556",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-04076a8fea86",
+      "name": "수입원",
+      "kind": "role",
+      "group_id": "co-04076a8fea86",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-04076a8fea86",
+      "name": "독일 프리미엄 펫푸드 공식수입원",
+      "kind": "product",
+      "group_id": "co-04076a8fea86",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-eaa032d203b8",
+      "name": "공예 용품 소개",
+      "kind": "role",
+      "group_id": "co-eaa032d203b8",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-eaa032d203b8",
+      "name": "옻칠과 나전칠기를 바탕으로 한국 전통공예를 반려동물 라이프스타일 제품에 적용해 기획·제작",
+      "kind": "product",
+      "group_id": "co-eaa032d203b8",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-615f6543fe74",
+      "name": "매트 소개",
+      "kind": "role",
+      "group_id": "co-615f6543fe74",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-615f6543fe74",
+      "name": "층간소음매트, 반려동물 전용매트, TPU 시그니처글램매트, 안전한 난연매트, 틈새제로 친환경 항균 매트, 셀프시공 가능 빅사이즈 매트",
+      "kind": "product",
+      "group_id": "co-615f6543fe74",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-6c99289ce941",
+      "name": "가구 제작",
+      "kind": "role",
+      "group_id": "co-6c99289ce941",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-6c99289ce941",
+      "name": "맞춤가구 전문기업, 가구 제작부터 공간 맞춤 시공까지",
+      "kind": "product",
+      "group_id": "co-6c99289ce941",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-99230cb1bad3",
+      "name": "정서 관리 소개",
+      "kind": "role",
+      "group_id": "co-99230cb1bad3",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-99230cb1bad3",
+      "name": "반려견의 감정과 후각에 집중한 정서케어 솔루션",
+      "kind": "product",
+      "group_id": "co-99230cb1bad3",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-c1e1d84f0d9b",
+      "name": "생활용품 브랜드",
+      "kind": "role",
+      "group_id": "co-c1e1d84f0d9b",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-c1e1d84f0d9b",
+      "name": "반려동물 라이프스타일 브랜드",
+      "kind": "product",
+      "group_id": "co-c1e1d84f0d9b",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-62f2e04afd42",
+      "name": "가구 제작",
+      "kind": "role",
+      "group_id": "co-62f2e04afd42",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-62f2e04afd42",
+      "name": "디자인 및 제작",
+      "kind": "product",
+      "group_id": "co-62f2e04afd42",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-bf6cebb8bd9a",
+      "name": "의류 소개",
+      "kind": "role",
+      "group_id": "co-bf6cebb8bd9a",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-bf6cebb8bd9a",
+      "name": "반려견 패션",
+      "kind": "product",
+      "group_id": "co-bf6cebb8bd9a",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-6be501273692",
+      "name": "영양제 브랜드",
+      "kind": "role",
+      "group_id": "co-6be501273692",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-6be501273692",
+      "name": "반려동물 영양제 및 자연식 브랜드 운영",
+      "kind": "product",
+      "group_id": "co-6be501273692",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-e6700454d01f",
+      "name": "광원 개발",
+      "kind": "role",
+      "group_id": "co-e6700454d01f",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-e6700454d01f",
+      "name": "Bio-OLED light technology를 개발해 반려동물의 건강과 행복, 면역력 향상에 기여하는 웰니스·치유 관련 역량",
+      "kind": "product",
+      "group_id": "co-e6700454d01f",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-9aa8c8755561",
+      "name": "선별 판매",
+      "kind": "role",
+      "group_id": "co-9aa8c8755561",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-9aa8c8755561",
+      "name": "반려동물용 윤리적·고품질 브랜드 제품의 엄선 및 판매",
+      "kind": "product",
+      "group_id": "co-9aa8c8755561",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-0d149033ef8c",
+      "name": "생활용품 소개",
+      "kind": "role",
+      "group_id": "co-0d149033ef8c",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-0d149033ef8c",
+      "name": "반려동물용 친환경 라이프스타일 제품",
+      "kind": "product",
+      "group_id": "co-0d149033ef8c",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-0b5f661e8e45",
+      "name": "배변 패드 소개",
+      "kind": "role",
+      "group_id": "co-0b5f661e8e45",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-0b5f661e8e45",
+      "name": "반려동물용 프리미엄 매직 드라이 패드",
+      "kind": "product",
+      "group_id": "co-0b5f661e8e45",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-928f3b7d32ff",
+      "name": "식기 맞춤 제작",
+      "kind": "role",
+      "group_id": "co-928f3b7d32ff",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-928f3b7d32ff",
+      "name": "펫 식기 스탠드에 펫 이름을 넣는 맞춤 제작이 가능하고, 전자레인지 및 식기세척기 사용이 가능하다.",
+      "kind": "product",
+      "group_id": "co-928f3b7d32ff",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-ec59fc09a6e4",
+      "name": "폐기 용품 소개",
+      "kind": "role",
+      "group_id": "co-ec59fc09a6e4",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-ec59fc09a6e4",
+      "name": "냄새 차단 쓰레기통 및 리필 봉투/쓰레기 처리 솔루션",
+      "kind": "product",
+      "group_id": "co-ec59fc09a6e4",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-ccf528b39622",
+      "name": "박람회 안내",
+      "kind": "role",
+      "group_id": "co-ccf528b39622",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-ccf528b39622",
+      "name": "반려동물 산업 박람회",
+      "kind": "product",
+      "group_id": "co-ccf528b39622",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-b2d1d136f3ff",
+      "name": "사료 브랜드",
+      "kind": "role",
+      "group_id": "co-b2d1d136f3ff",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-b2d1d136f3ff",
+      "name": "반려동물용 펫푸드 브랜드/제품군",
+      "kind": "product",
+      "group_id": "co-b2d1d136f3ff",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-ada60c002af3",
+      "name": "이동가방 소개",
+      "kind": "role",
+      "group_id": "co-ada60c002af3",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-ada60c002af3",
+      "name": "3way 올인원 반려동물 이동가방(프론트백·크로스백·토트백)",
+      "kind": "product",
+      "group_id": "co-ada60c002af3",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-248f824bde1f",
+      "name": "영양 설계",
+      "kind": "role",
+      "group_id": "co-248f824bde1f",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-248f824bde1f",
+      "name": "반려동물 장내 마이크로바이옴을 고려한 영양설계 기반 제품",
+      "kind": "product",
+      "group_id": "co-248f824bde1f",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-ed37d8b6cf40",
+      "name": "재활 용품 제작",
+      "kind": "role",
+      "group_id": "co-ed37d8b6cf40",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-ed37d8b6cf40",
+      "name": "반려견 재활용 현수식 휠체어와 하네스를 제작하는 업체",
+      "kind": "product",
+      "group_id": "co-ed37d8b6cf40",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-3efc248438c8",
+      "name": "식기 소개",
+      "kind": "role",
+      "group_id": "co-3efc248438c8",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-3efc248438c8",
+      "name": "반려동물 식기 용품",
+      "kind": "product",
+      "group_id": "co-3efc248438c8",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-f04fffbbae27",
+      "name": "펫테크 브랜드",
+      "kind": "role",
+      "group_id": "co-f04fffbbae27",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-f04fffbbae27",
+      "name": "글로벌 스탠다드를 지향하는 펫테크 브랜드 운영",
+      "kind": "product",
+      "group_id": "co-f04fffbbae27",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-45860756c4a0",
+      "name": "자연식 브랜드",
+      "kind": "role",
+      "group_id": "co-45860756c4a0",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-45860756c4a0",
+      "name": "프리미엄 반려동물 자연식 브랜드",
+      "kind": "product",
+      "group_id": "co-45860756c4a0",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-ec638750d973",
+      "name": "피부 관리 브랜드",
+      "kind": "role",
+      "group_id": "co-ec638750d973",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-ec638750d973",
+      "name": "반려동물 피부 케어 브랜드로 다양한 목욕·세정·미스트·치약·밤·빗질·탈취 제품을 취급한다.",
+      "kind": "product",
+      "group_id": "co-ec638750d973",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-5ed476c10ad7",
+      "name": "보호 용품 소개",
+      "kind": "role",
+      "group_id": "co-5ed476c10ad7",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-5ed476c10ad7",
+      "name": "상처보호캡, 반려동물 상처 및 수술 부위 보호 제품(ANDAZZI PET)",
+      "kind": "product",
+      "group_id": "co-5ed476c10ad7",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-5fdbafeb1e52",
+      "name": "필터 적용 기기 소개",
+      "kind": "role",
+      "group_id": "co-5fdbafeb1e52",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-5fdbafeb1e52",
+      "name": "H13 등급 헤파 필터 적용",
+      "kind": "product",
+      "group_id": "co-5fdbafeb1e52",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-452583eb25b3",
+      "name": "생활용품 소개",
+      "kind": "role",
+      "group_id": "co-452583eb25b3",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-452583eb25b3",
+      "name": "반려동물과 보호자의 일상을 위한 펫 리빙·웰니스 제품",
+      "kind": "product",
+      "group_id": "co-452583eb25b3",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-72f47f9be737",
+      "name": "영양제 소개",
+      "kind": "role",
+      "group_id": "co-72f47f9be737",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-product-co-72f47f9be737",
+      "name": "먹는 초유엑소좀 반려동물 영양제",
+      "kind": "product",
+      "group_id": "co-72f47f9be737",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "id": "role-co-d7169b54ce6a",
+      "name": "산책용품 소개",
+      "kind": "role",
+      "group_id": "co-d7169b54ce6a",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-d7169b54ce6a",
+      "name": "반려견과 보호자를 위한 산책용 라이프케어 제품을 제공함",
+      "kind": "product",
+      "group_id": "co-d7169b54ce6a",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-315f5b15af43",
+      "name": "유모차 소개",
+      "kind": "role",
+      "group_id": "co-315f5b15af43",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-315f5b15af43",
+      "name": "반려동물용 펫 스트롤러/펫 웨건",
+      "kind": "product",
+      "group_id": "co-315f5b15af43",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-3951efd30b5c",
+      "name": "의료기기 브랜드",
+      "kind": "role",
+      "group_id": "co-3951efd30b5c",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-3951efd30b5c",
+      "name": "동물용 의료기기를 기반으로 한 반려동물 헬스케어 브랜드",
+      "kind": "product",
+      "group_id": "co-3951efd30b5c",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-658fb72b0e6d",
+      "name": "사료 소개",
+      "kind": "role",
+      "group_id": "co-658fb72b0e6d",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-658fb72b0e6d",
+      "name": "반려동물용 건강한 다이어트 펫푸드",
+      "kind": "product",
+      "group_id": "co-658fb72b0e6d",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-e62cd4984a47",
+      "name": "사료 소개",
+      "kind": "role",
+      "group_id": "co-e62cd4984a47",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-e62cd4984a47",
+      "name": "반려동물용 한식펫푸드",
+      "kind": "product",
+      "group_id": "co-e62cd4984a47",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-9a5b5059706b",
+      "name": "포장재 공급",
+      "kind": "role",
+      "group_id": "co-9a5b5059706b",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-9a5b5059706b",
+      "name": "반려동물 식품 포장재 생산 및 관련 포장 제품 공급",
+      "kind": "product",
+      "group_id": "co-9a5b5059706b",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-1f0b48671854",
+      "name": "보조 제품 소개",
+      "kind": "role",
+      "group_id": "co-1f0b48671854",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-1f0b48671854",
+      "name": "반려동물 기능성 보조제 및 구강·관절·심장·간·눈 건강 관련 제품을 소개하는 업체",
+      "kind": "product",
+      "group_id": "co-1f0b48671854",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-7bac667867a1",
+      "name": "구강용품 소개",
+      "kind": "role",
+      "group_id": "co-7bac667867a1",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-7bac667867a1",
+      "name": "반려견용 칫솔, 손가락 칫솔, 치아 클리너, 멀티 이온 방출 플레이트",
+      "kind": "product",
+      "group_id": "co-7bac667867a1",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-710a0b9cf39a",
+      "name": "아웃도어 용품 소개",
+      "kind": "role",
+      "group_id": "co-710a0b9cf39a",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-710a0b9cf39a",
+      "name": "반려견과 보호자가 함께하는 이동과 머무름을 위한 어반 아웃도어 브랜드",
+      "kind": "product",
+      "group_id": "co-710a0b9cf39a",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-3200a02e335e",
+      "name": "세정 용품 브랜드",
+      "kind": "role",
+      "group_id": "co-3200a02e335e",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-3200a02e335e",
+      "name": "반려동물 케어 제품 브랜드",
+      "kind": "product",
+      "group_id": "co-3200a02e335e",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-3e87da816d13",
+      "name": "동결건조 제품 소개",
+      "kind": "role",
+      "group_id": "co-3e87da816d13",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-3e87da816d13",
+      "name": "반려동물용 프리미엄 동결건조 사료·간식·토퍼·브로스 토퍼·영양제 캡슐을 제공하는 펫푸드 브랜드",
+      "kind": "product",
+      "group_id": "co-3e87da816d13",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-7a854df27518",
+      "name": "피부 관리 브랜드",
+      "kind": "role",
+      "group_id": "co-7a854df27518",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-7a854df27518",
+      "name": "반려동물 피부·피모 케어 제품을 중심으로 한 스킨케어 브랜드",
+      "kind": "product",
+      "group_id": "co-7a854df27518",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-4704f3b19d55",
+      "name": "수분 보충 브랜드",
+      "kind": "role",
+      "group_id": "co-4704f3b19d55",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-4704f3b19d55",
+      "name": "반려동물용 수분·전해질 보충 브랜드",
+      "kind": "product",
+      "group_id": "co-4704f3b19d55",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-edc7922f4b0b",
+      "name": "영양제 생산",
+      "kind": "role",
+      "group_id": "co-edc7922f4b0b",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-edc7922f4b0b",
+      "name": "반려견 전문영양제 생산/개발, 300mg 단위 제품 제공, 전문 품질관리 기반 제조, 천연·한방·양방 성분을 조합한 기능성 제품 개발",
+      "kind": "product",
+      "group_id": "co-edc7922f4b0b",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-co-c7308813fe4e",
+      "name": "동결건조 제품 소개",
+      "kind": "role",
+      "group_id": "co-c7308813fe4e",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-product-co-c7308813fe4e",
+      "name": "반려견·반려묘용 동결건조 사료/너겟 포뮬라, 생원료·신선식 펫푸드",
+      "kind": "product",
+      "group_id": "co-c7308813fe4e",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "id": "role-co-60ba8d414c1f",
+      "name": "생활용품 브랜드",
+      "kind": "role",
+      "group_id": "co-60ba8d414c1f",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-product-co-60ba8d414c1f",
+      "name": "프리미엄 반려동물 라이프스타일 브랜드",
+      "kind": "product",
+      "group_id": "co-60ba8d414c1f",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "role-co-942bef99edce",
+      "name": "수제 간식 소개",
+      "kind": "role",
+      "group_id": "co-942bef99edce",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-product-co-942bef99edce",
+      "name": "수제간식, 수제사료, 수제베이커리, 케이크, 오프라인 매장 판매, 온라인 쇼핑",
+      "kind": "product",
+      "group_id": "co-942bef99edce",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "product-co-48c5e1d53055",
+      "name": "맞춤 생산 서비스",
+      "kind": "product",
+      "group_id": "co-48c5e1d53055",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "product-co-928f3b7d32ff",
+      "name": "맞춤 제작하는 반려동물 식기와 스탠드",
+      "kind": "product",
+      "group_id": "co-928f3b7d32ff",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "product-co-7bac667867a1",
+      "name": "규격이 여러 개인 반려견용 칫솔",
+      "kind": "product",
+      "group_id": "co-7bac667867a1",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "id": "product-co-5fdbafeb1e52",
+      "name": "헤파 필터를 표시한 털 포집 기기",
+      "kind": "product",
+      "group_id": "co-5fdbafeb1e52",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "id": "role-private-label",
+      "name": "자체 상표 식품 브랜드 운영",
+      "kind": "role",
+      "source_ids": [
+        "united"
+      ]
+    },
+    {
+      "id": "need-private-label",
+      "name": "위탁 생산 배합과 포장 계획 마련",
+      "kind": "need",
+      "source_ids": [
+        "united"
+      ]
+    },
+    {
+      "id": "need-co-a1856c6f1c72",
+      "name": "후원·봉사·입양 또는 임시 보호 참여",
+      "kind": "need",
+      "group_id": "co-a1856c6f1c72",
+      "fact_ids": [
+        "f7"
+      ]
+    },
+    {
+      "id": "need-co-d5b6157025b0",
+      "name": "부스 예약 또는 광고 문의",
+      "kind": "need",
+      "group_id": "co-d5b6157025b0",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "role-edge-co-b7303691c058",
+      "subject": "actor-co-b7303691c058",
+      "predicate": "has_role",
+      "object": "role-co-b7303691c058",
+      "group_id": "co-b7303691c058",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-b7303691c058"
+    },
+    {
+      "id": "role-edge-co-f061249d119a",
+      "subject": "actor-co-f061249d119a",
+      "predicate": "has_role",
+      "object": "role-co-f061249d119a",
+      "group_id": "co-f061249d119a",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-f061249d119a"
+    },
+    {
+      "id": "role-edge-co-36da0d71a314",
+      "subject": "actor-co-36da0d71a314",
+      "predicate": "has_role",
+      "object": "role-co-36da0d71a314",
+      "group_id": "co-36da0d71a314",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-36da0d71a314"
+    },
+    {
+      "id": "role-edge-co-a1856c6f1c72",
+      "subject": "actor-co-a1856c6f1c72",
+      "predicate": "has_role",
+      "object": "role-co-a1856c6f1c72",
+      "group_id": "co-a1856c6f1c72",
+      "fact_ids": [
+        "f6"
+      ],
+      "field": "기타",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-a1856c6f1c72"
+    },
+    {
+      "id": "role-edge-co-9c68b544c41c",
+      "subject": "actor-co-9c68b544c41c",
+      "predicate": "has_role",
+      "object": "role-co-9c68b544c41c",
+      "group_id": "co-9c68b544c41c",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-9c68b544c41c"
+    },
+    {
+      "id": "role-edge-co-db98452dea4a",
+      "subject": "actor-co-db98452dea4a",
+      "predicate": "has_role",
+      "object": "role-co-db98452dea4a",
+      "group_id": "co-db98452dea4a",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-db98452dea4a"
+    },
+    {
+      "id": "role-edge-co-c1299854f2b2",
+      "subject": "actor-co-c1299854f2b2",
+      "predicate": "has_role",
+      "object": "role-co-c1299854f2b2",
+      "group_id": "co-c1299854f2b2",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-c1299854f2b2"
+    },
+    {
+      "id": "role-edge-co-10bbe0b9dc25",
+      "subject": "actor-co-10bbe0b9dc25",
+      "predicate": "has_role",
+      "object": "role-co-10bbe0b9dc25",
+      "group_id": "co-10bbe0b9dc25",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-10bbe0b9dc25"
+    },
+    {
+      "id": "role-edge-co-efbe2d82e6e5",
+      "subject": "actor-co-efbe2d82e6e5",
+      "predicate": "has_role",
+      "object": "role-co-efbe2d82e6e5",
+      "group_id": "co-efbe2d82e6e5",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫테크",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-efbe2d82e6e5"
+    },
+    {
+      "id": "role-edge-co-67a7743cdaba",
+      "subject": "actor-co-67a7743cdaba",
+      "predicate": "has_role",
+      "object": "role-co-67a7743cdaba",
+      "group_id": "co-67a7743cdaba",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-67a7743cdaba"
+    },
+    {
+      "id": "role-edge-co-006f7b7db834",
+      "subject": "actor-co-006f7b7db834",
+      "predicate": "has_role",
+      "object": "role-co-006f7b7db834",
+      "group_id": "co-006f7b7db834",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-006f7b7db834"
+    },
+    {
+      "id": "role-edge-co-65ab629ce21d",
+      "subject": "actor-co-65ab629ce21d",
+      "predicate": "has_role",
+      "object": "role-co-65ab629ce21d",
+      "group_id": "co-65ab629ce21d",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-65ab629ce21d"
+    },
+    {
+      "id": "role-edge-co-48c5e1d53055",
+      "subject": "actor-co-48c5e1d53055",
+      "predicate": "has_role",
+      "object": "role-co-48c5e1d53055",
+      "group_id": "co-48c5e1d53055",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-48c5e1d53055"
+    },
+    {
+      "id": "role-edge-co-1be7bd7d0f6f",
+      "subject": "actor-co-1be7bd7d0f6f",
+      "predicate": "has_role",
+      "object": "role-co-1be7bd7d0f6f",
+      "group_id": "co-1be7bd7d0f6f",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-1be7bd7d0f6f"
+    },
+    {
+      "id": "role-edge-co-f698b953921b",
+      "subject": "actor-co-f698b953921b",
+      "predicate": "has_role",
+      "object": "role-co-f698b953921b",
+      "group_id": "co-f698b953921b",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-f698b953921b"
+    },
+    {
+      "id": "role-edge-co-9db72ef16d60",
+      "subject": "actor-co-9db72ef16d60",
+      "predicate": "has_role",
+      "object": "role-co-9db72ef16d60",
+      "group_id": "co-9db72ef16d60",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-9db72ef16d60"
+    },
+    {
+      "id": "role-edge-co-b95a2b4b133f",
+      "subject": "actor-co-b95a2b4b133f",
+      "predicate": "has_role",
+      "object": "role-co-b95a2b4b133f",
+      "group_id": "co-b95a2b4b133f",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-b95a2b4b133f"
+    },
+    {
+      "id": "role-edge-co-12b071b1b6ae",
+      "subject": "actor-co-12b071b1b6ae",
+      "predicate": "has_role",
+      "object": "role-co-12b071b1b6ae",
+      "group_id": "co-12b071b1b6ae",
+      "fact_ids": [
+        "f6"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-12b071b1b6ae"
+    },
+    {
+      "id": "role-edge-co-2bfb4f9904f7",
+      "subject": "actor-co-2bfb4f9904f7",
+      "predicate": "has_role",
+      "object": "role-co-2bfb4f9904f7",
+      "group_id": "co-2bfb4f9904f7",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-2bfb4f9904f7"
+    },
+    {
+      "id": "role-edge-co-d5b6157025b0",
+      "subject": "actor-co-d5b6157025b0",
+      "predicate": "has_role",
+      "object": "role-co-d5b6157025b0",
+      "group_id": "co-d5b6157025b0",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "기타",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-d5b6157025b0"
+    },
+    {
+      "id": "role-edge-co-a3e17bcb1df7",
+      "subject": "actor-co-a3e17bcb1df7",
+      "predicate": "has_role",
+      "object": "role-co-a3e17bcb1df7",
+      "group_id": "co-a3e17bcb1df7",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-a3e17bcb1df7"
+    },
+    {
+      "id": "role-edge-co-61b4d86da422",
+      "subject": "actor-co-61b4d86da422",
+      "predicate": "has_role",
+      "object": "role-co-61b4d86da422",
+      "group_id": "co-61b4d86da422",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-61b4d86da422"
+    },
+    {
+      "id": "role-edge-co-c56f3bc5fd70",
+      "subject": "actor-co-c56f3bc5fd70",
+      "predicate": "has_role",
+      "object": "role-co-c56f3bc5fd70",
+      "group_id": "co-c56f3bc5fd70",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-c56f3bc5fd70"
+    },
+    {
+      "id": "role-edge-co-c32585352611",
+      "subject": "actor-co-c32585352611",
+      "predicate": "has_role",
+      "object": "role-co-c32585352611",
+      "group_id": "co-c32585352611",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫테크",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-c32585352611"
+    },
+    {
+      "id": "role-edge-co-3ef3bebda7e1",
+      "subject": "actor-co-3ef3bebda7e1",
+      "predicate": "has_role",
+      "object": "role-co-3ef3bebda7e1",
+      "group_id": "co-3ef3bebda7e1",
+      "fact_ids": [
+        "f6"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-3ef3bebda7e1"
+    },
+    {
+      "id": "role-edge-co-aeb9543f9535",
+      "subject": "actor-co-aeb9543f9535",
+      "predicate": "has_role",
+      "object": "role-co-aeb9543f9535",
+      "group_id": "co-aeb9543f9535",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-aeb9543f9535"
+    },
+    {
+      "id": "role-edge-co-4ff67c8eb4a6",
+      "subject": "actor-co-4ff67c8eb4a6",
+      "predicate": "has_role",
+      "object": "role-co-4ff67c8eb4a6",
+      "group_id": "co-4ff67c8eb4a6",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-4ff67c8eb4a6"
+    },
+    {
+      "id": "role-edge-co-4e6750b2ca08",
+      "subject": "actor-co-4e6750b2ca08",
+      "predicate": "has_role",
+      "object": "role-co-4e6750b2ca08",
+      "group_id": "co-4e6750b2ca08",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-4e6750b2ca08"
+    },
+    {
+      "id": "role-edge-co-a104c9881012",
+      "subject": "actor-co-a104c9881012",
+      "predicate": "has_role",
+      "object": "role-co-a104c9881012",
+      "group_id": "co-a104c9881012",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-a104c9881012"
+    },
+    {
+      "id": "role-edge-co-73e966eb1b19",
+      "subject": "actor-co-73e966eb1b19",
+      "predicate": "has_role",
+      "object": "role-co-73e966eb1b19",
+      "group_id": "co-73e966eb1b19",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-73e966eb1b19"
+    },
+    {
+      "id": "role-edge-co-f026d61b4d15",
+      "subject": "actor-co-f026d61b4d15",
+      "predicate": "has_role",
+      "object": "role-co-f026d61b4d15",
+      "group_id": "co-f026d61b4d15",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫테크",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-f026d61b4d15"
+    },
+    {
+      "id": "role-edge-co-c47fbc5d87a1",
+      "subject": "actor-co-c47fbc5d87a1",
+      "predicate": "has_role",
+      "object": "role-co-c47fbc5d87a1",
+      "group_id": "co-c47fbc5d87a1",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-c47fbc5d87a1"
+    },
+    {
+      "id": "role-edge-co-cc61fa8a5692",
+      "subject": "actor-co-cc61fa8a5692",
+      "predicate": "has_role",
+      "object": "role-co-cc61fa8a5692",
+      "group_id": "co-cc61fa8a5692",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-cc61fa8a5692"
+    },
+    {
+      "id": "role-edge-co-286c4a197f0d",
+      "subject": "actor-co-286c4a197f0d",
+      "predicate": "has_role",
+      "object": "role-co-286c4a197f0d",
+      "group_id": "co-286c4a197f0d",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-286c4a197f0d"
+    },
+    {
+      "id": "role-edge-co-74c96433204e",
+      "subject": "actor-co-74c96433204e",
+      "predicate": "has_role",
+      "object": "role-co-74c96433204e",
+      "group_id": "co-74c96433204e",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-74c96433204e"
+    },
+    {
+      "id": "role-edge-co-da3365c5c556",
+      "subject": "actor-co-da3365c5c556",
+      "predicate": "has_role",
+      "object": "role-co-da3365c5c556",
+      "group_id": "co-da3365c5c556",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-da3365c5c556"
+    },
+    {
+      "id": "role-edge-co-04076a8fea86",
+      "subject": "actor-co-04076a8fea86",
+      "predicate": "has_role",
+      "object": "role-co-04076a8fea86",
+      "group_id": "co-04076a8fea86",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-04076a8fea86"
+    },
+    {
+      "id": "role-edge-co-eaa032d203b8",
+      "subject": "actor-co-eaa032d203b8",
+      "predicate": "has_role",
+      "object": "role-co-eaa032d203b8",
+      "group_id": "co-eaa032d203b8",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-eaa032d203b8"
+    },
+    {
+      "id": "role-edge-co-615f6543fe74",
+      "subject": "actor-co-615f6543fe74",
+      "predicate": "has_role",
+      "object": "role-co-615f6543fe74",
+      "group_id": "co-615f6543fe74",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-615f6543fe74"
+    },
+    {
+      "id": "role-edge-co-6c99289ce941",
+      "subject": "actor-co-6c99289ce941",
+      "predicate": "has_role",
+      "object": "role-co-6c99289ce941",
+      "group_id": "co-6c99289ce941",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-6c99289ce941"
+    },
+    {
+      "id": "role-edge-co-99230cb1bad3",
+      "subject": "actor-co-99230cb1bad3",
+      "predicate": "has_role",
+      "object": "role-co-99230cb1bad3",
+      "group_id": "co-99230cb1bad3",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-99230cb1bad3"
+    },
+    {
+      "id": "role-edge-co-c1e1d84f0d9b",
+      "subject": "actor-co-c1e1d84f0d9b",
+      "predicate": "has_role",
+      "object": "role-co-c1e1d84f0d9b",
+      "group_id": "co-c1e1d84f0d9b",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-c1e1d84f0d9b"
+    },
+    {
+      "id": "role-edge-co-62f2e04afd42",
+      "subject": "actor-co-62f2e04afd42",
+      "predicate": "has_role",
+      "object": "role-co-62f2e04afd42",
+      "group_id": "co-62f2e04afd42",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-62f2e04afd42"
+    },
+    {
+      "id": "role-edge-co-bf6cebb8bd9a",
+      "subject": "actor-co-bf6cebb8bd9a",
+      "predicate": "has_role",
+      "object": "role-co-bf6cebb8bd9a",
+      "group_id": "co-bf6cebb8bd9a",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-bf6cebb8bd9a"
+    },
+    {
+      "id": "role-edge-co-6be501273692",
+      "subject": "actor-co-6be501273692",
+      "predicate": "has_role",
+      "object": "role-co-6be501273692",
+      "group_id": "co-6be501273692",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-6be501273692"
+    },
+    {
+      "id": "role-edge-co-e6700454d01f",
+      "subject": "actor-co-e6700454d01f",
+      "predicate": "has_role",
+      "object": "role-co-e6700454d01f",
+      "group_id": "co-e6700454d01f",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫테크",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-e6700454d01f"
+    },
+    {
+      "id": "role-edge-co-9aa8c8755561",
+      "subject": "actor-co-9aa8c8755561",
+      "predicate": "has_role",
+      "object": "role-co-9aa8c8755561",
+      "group_id": "co-9aa8c8755561",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-9aa8c8755561"
+    },
+    {
+      "id": "role-edge-co-0d149033ef8c",
+      "subject": "actor-co-0d149033ef8c",
+      "predicate": "has_role",
+      "object": "role-co-0d149033ef8c",
+      "group_id": "co-0d149033ef8c",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-0d149033ef8c"
+    },
+    {
+      "id": "role-edge-co-0b5f661e8e45",
+      "subject": "actor-co-0b5f661e8e45",
+      "predicate": "has_role",
+      "object": "role-co-0b5f661e8e45",
+      "group_id": "co-0b5f661e8e45",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-0b5f661e8e45"
+    },
+    {
+      "id": "role-edge-co-928f3b7d32ff",
+      "subject": "actor-co-928f3b7d32ff",
+      "predicate": "has_role",
+      "object": "role-co-928f3b7d32ff",
+      "group_id": "co-928f3b7d32ff",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-928f3b7d32ff"
+    },
+    {
+      "id": "role-edge-co-ec59fc09a6e4",
+      "subject": "actor-co-ec59fc09a6e4",
+      "predicate": "has_role",
+      "object": "role-co-ec59fc09a6e4",
+      "group_id": "co-ec59fc09a6e4",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-ec59fc09a6e4"
+    },
+    {
+      "id": "role-edge-co-ccf528b39622",
+      "subject": "actor-co-ccf528b39622",
+      "predicate": "has_role",
+      "object": "role-co-ccf528b39622",
+      "group_id": "co-ccf528b39622",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "기타",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-ccf528b39622"
+    },
+    {
+      "id": "role-edge-co-b2d1d136f3ff",
+      "subject": "actor-co-b2d1d136f3ff",
+      "predicate": "has_role",
+      "object": "role-co-b2d1d136f3ff",
+      "group_id": "co-b2d1d136f3ff",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-b2d1d136f3ff"
+    },
+    {
+      "id": "role-edge-co-ada60c002af3",
+      "subject": "actor-co-ada60c002af3",
+      "predicate": "has_role",
+      "object": "role-co-ada60c002af3",
+      "group_id": "co-ada60c002af3",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-ada60c002af3"
+    },
+    {
+      "id": "role-edge-co-248f824bde1f",
+      "subject": "actor-co-248f824bde1f",
+      "predicate": "has_role",
+      "object": "role-co-248f824bde1f",
+      "group_id": "co-248f824bde1f",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-248f824bde1f"
+    },
+    {
+      "id": "role-edge-co-ed37d8b6cf40",
+      "subject": "actor-co-ed37d8b6cf40",
+      "predicate": "has_role",
+      "object": "role-co-ed37d8b6cf40",
+      "group_id": "co-ed37d8b6cf40",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-ed37d8b6cf40"
+    },
+    {
+      "id": "role-edge-co-3efc248438c8",
+      "subject": "actor-co-3efc248438c8",
+      "predicate": "has_role",
+      "object": "role-co-3efc248438c8",
+      "group_id": "co-3efc248438c8",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-3efc248438c8"
+    },
+    {
+      "id": "role-edge-co-f04fffbbae27",
+      "subject": "actor-co-f04fffbbae27",
+      "predicate": "has_role",
+      "object": "role-co-f04fffbbae27",
+      "group_id": "co-f04fffbbae27",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "펫테크",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-f04fffbbae27"
+    },
+    {
+      "id": "role-edge-co-45860756c4a0",
+      "subject": "actor-co-45860756c4a0",
+      "predicate": "has_role",
+      "object": "role-co-45860756c4a0",
+      "group_id": "co-45860756c4a0",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-45860756c4a0"
+    },
+    {
+      "id": "role-edge-co-ec638750d973",
+      "subject": "actor-co-ec638750d973",
+      "predicate": "has_role",
+      "object": "role-co-ec638750d973",
+      "group_id": "co-ec638750d973",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-ec638750d973"
+    },
+    {
+      "id": "role-edge-co-5ed476c10ad7",
+      "subject": "actor-co-5ed476c10ad7",
+      "predicate": "has_role",
+      "object": "role-co-5ed476c10ad7",
+      "group_id": "co-5ed476c10ad7",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-5ed476c10ad7"
+    },
+    {
+      "id": "role-edge-co-5fdbafeb1e52",
+      "subject": "actor-co-5fdbafeb1e52",
+      "predicate": "has_role",
+      "object": "role-co-5fdbafeb1e52",
+      "group_id": "co-5fdbafeb1e52",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫테크",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-5fdbafeb1e52"
+    },
+    {
+      "id": "role-edge-co-452583eb25b3",
+      "subject": "actor-co-452583eb25b3",
+      "predicate": "has_role",
+      "object": "role-co-452583eb25b3",
+      "group_id": "co-452583eb25b3",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-452583eb25b3"
+    },
+    {
+      "id": "role-edge-co-72f47f9be737",
+      "subject": "actor-co-72f47f9be737",
+      "predicate": "has_role",
+      "object": "role-co-72f47f9be737",
+      "group_id": "co-72f47f9be737",
+      "fact_ids": [
+        "f2"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-72f47f9be737"
+    },
+    {
+      "id": "role-edge-co-d7169b54ce6a",
+      "subject": "actor-co-d7169b54ce6a",
+      "predicate": "has_role",
+      "object": "role-co-d7169b54ce6a",
+      "group_id": "co-d7169b54ce6a",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-d7169b54ce6a"
+    },
+    {
+      "id": "role-edge-co-315f5b15af43",
+      "subject": "actor-co-315f5b15af43",
+      "predicate": "has_role",
+      "object": "role-co-315f5b15af43",
+      "group_id": "co-315f5b15af43",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-315f5b15af43"
+    },
+    {
+      "id": "role-edge-co-3951efd30b5c",
+      "subject": "actor-co-3951efd30b5c",
+      "predicate": "has_role",
+      "object": "role-co-3951efd30b5c",
+      "group_id": "co-3951efd30b5c",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-3951efd30b5c"
+    },
+    {
+      "id": "role-edge-co-658fb72b0e6d",
+      "subject": "actor-co-658fb72b0e6d",
+      "predicate": "has_role",
+      "object": "role-co-658fb72b0e6d",
+      "group_id": "co-658fb72b0e6d",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-658fb72b0e6d"
+    },
+    {
+      "id": "role-edge-co-e62cd4984a47",
+      "subject": "actor-co-e62cd4984a47",
+      "predicate": "has_role",
+      "object": "role-co-e62cd4984a47",
+      "group_id": "co-e62cd4984a47",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-e62cd4984a47"
+    },
+    {
+      "id": "role-edge-co-9a5b5059706b",
+      "subject": "actor-co-9a5b5059706b",
+      "predicate": "has_role",
+      "object": "role-co-9a5b5059706b",
+      "group_id": "co-9a5b5059706b",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-9a5b5059706b"
+    },
+    {
+      "id": "role-edge-co-1f0b48671854",
+      "subject": "actor-co-1f0b48671854",
+      "predicate": "has_role",
+      "object": "role-co-1f0b48671854",
+      "group_id": "co-1f0b48671854",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-1f0b48671854"
+    },
+    {
+      "id": "role-edge-co-7bac667867a1",
+      "subject": "actor-co-7bac667867a1",
+      "predicate": "has_role",
+      "object": "role-co-7bac667867a1",
+      "group_id": "co-7bac667867a1",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-7bac667867a1"
+    },
+    {
+      "id": "role-edge-co-710a0b9cf39a",
+      "subject": "actor-co-710a0b9cf39a",
+      "predicate": "has_role",
+      "object": "role-co-710a0b9cf39a",
+      "group_id": "co-710a0b9cf39a",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-710a0b9cf39a"
+    },
+    {
+      "id": "role-edge-co-3200a02e335e",
+      "subject": "actor-co-3200a02e335e",
+      "predicate": "has_role",
+      "object": "role-co-3200a02e335e",
+      "group_id": "co-3200a02e335e",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-3200a02e335e"
+    },
+    {
+      "id": "role-edge-co-3e87da816d13",
+      "subject": "actor-co-3e87da816d13",
+      "predicate": "has_role",
+      "object": "role-co-3e87da816d13",
+      "group_id": "co-3e87da816d13",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-3e87da816d13"
+    },
+    {
+      "id": "role-edge-co-7a854df27518",
+      "subject": "actor-co-7a854df27518",
+      "predicate": "has_role",
+      "object": "role-co-7a854df27518",
+      "group_id": "co-7a854df27518",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-7a854df27518"
+    },
+    {
+      "id": "role-edge-co-4704f3b19d55",
+      "subject": "actor-co-4704f3b19d55",
+      "predicate": "has_role",
+      "object": "role-co-4704f3b19d55",
+      "group_id": "co-4704f3b19d55",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-4704f3b19d55"
+    },
+    {
+      "id": "role-edge-co-edc7922f4b0b",
+      "subject": "actor-co-edc7922f4b0b",
+      "predicate": "has_role",
+      "object": "role-co-edc7922f4b0b",
+      "group_id": "co-edc7922f4b0b",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "헬스케어",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-edc7922f4b0b"
+    },
+    {
+      "id": "role-edge-co-c7308813fe4e",
+      "subject": "actor-co-c7308813fe4e",
+      "predicate": "has_role",
+      "object": "role-co-c7308813fe4e",
+      "group_id": "co-c7308813fe4e",
+      "fact_ids": [
+        "f4"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-c7308813fe4e"
+    },
+    {
+      "id": "role-edge-co-60ba8d414c1f",
+      "subject": "actor-co-60ba8d414c1f",
+      "predicate": "has_role",
+      "object": "role-co-60ba8d414c1f",
+      "group_id": "co-60ba8d414c1f",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-60ba8d414c1f"
+    },
+    {
+      "id": "role-edge-co-942bef99edce",
+      "subject": "actor-co-942bef99edce",
+      "predicate": "has_role",
+      "object": "role-co-942bef99edce",
+      "group_id": "co-942bef99edce",
+      "fact_ids": [
+        "f5"
+      ],
+      "field": "펫푸드",
+      "period": "카탈로그 표기 시점",
+      "product": "role-product-co-942bef99edce"
+    },
+    {
+      "id": "support-co-48c5e1d53055",
+      "subject": "actor-co-48c5e1d53055",
+      "predicate": "offers",
+      "object": "product-co-48c5e1d53055",
+      "group_id": "co-48c5e1d53055",
+      "field": "펫푸드",
+      "fact_ids": [
+        "f5"
+      ],
+      "source_ids": [
+        "krei"
+      ],
+      "role": "role-co-48c5e1d53055"
+    },
+    {
+      "id": "support-co-928f3b7d32ff",
+      "subject": "actor-co-928f3b7d32ff",
+      "predicate": "offers",
+      "object": "product-co-928f3b7d32ff",
+      "group_id": "co-928f3b7d32ff",
+      "field": "용품",
+      "fact_ids": [
+        "f5"
+      ],
+      "source_ids": [
+        "cdc"
+      ],
+      "role": "role-co-928f3b7d32ff"
+    },
+    {
+      "id": "support-co-7bac667867a1",
+      "subject": "actor-co-7bac667867a1",
+      "predicate": "offers",
+      "object": "product-co-7bac667867a1",
+      "group_id": "co-7bac667867a1",
+      "field": "헬스케어",
+      "fact_ids": [
+        "f3"
+      ],
+      "source_ids": [
+        "vohc",
+        "vohc-size"
+      ],
+      "role": "role-co-7bac667867a1"
+    },
+    {
+      "id": "support-co-5fdbafeb1e52",
+      "subject": "actor-co-5fdbafeb1e52",
+      "predicate": "offers",
+      "object": "product-co-5fdbafeb1e52",
+      "group_id": "co-5fdbafeb1e52",
+      "field": "펫테크",
+      "fact_ids": [
+        "f5"
+      ],
+      "source_ids": [
+        "epa"
+      ],
+      "role": "role-co-5fdbafeb1e52"
+    },
+    {
+      "id": "armeal-operator",
+      "subject": "armeal-operator-other",
+      "predicate": "operates",
+      "object": "actor-co-45860756c4a0",
+      "group_id": "co-45860756c4a0",
+      "fact_ids": [
+        "f1"
+      ],
+      "source_ids": [],
+      "period": null
+    },
+    {
+      "id": "monge-2017",
+      "subject": "actor-co-f698b953921b",
+      "predicate": "partnered_with",
+      "object": "monge-2017-other",
+      "group_id": "co-f698b953921b",
+      "fact_ids": [
+        "f7"
+      ],
+      "source_ids": [
+        "monge"
+      ],
+      "period": "2017년 계약 이력"
+    },
+    {
+      "id": "supplies-co-b95a2b4b133f",
+      "subject": "actor-co-b95a2b4b133f",
+      "predicate": "has_role",
+      "object": "role-co-b95a2b4b133f",
+      "group_id": "co-b95a2b4b133f",
+      "fact_ids": [
+        "f3"
+      ],
+      "field": "용품",
+      "product": "role-product-co-b95a2b4b133f",
+      "period": "카탈로그 표기 시점"
+    },
+    {
+      "id": "needs-private-label",
+      "subject": "role-private-label",
+      "predicate": "typically_needs",
+      "object": "need-private-label",
+      "source_ids": [
+        "united"
+      ]
+    },
+    {
+      "id": "request-co-a1856c6f1c72",
+      "subject": "actor-co-a1856c6f1c72",
+      "predicate": "requests",
+      "object": "need-co-a1856c6f1c72",
+      "group_id": "co-a1856c6f1c72",
+      "fact_ids": [
+        "f7"
+      ],
+      "target": "후원자·봉사자·입양 또는 임시 보호 희망자",
+      "content": "후원·봉사·입양 또는 임시 보호 참여"
+    },
+    {
+      "id": "request-co-d5b6157025b0",
+      "subject": "actor-co-d5b6157025b0",
+      "predicate": "requests",
+      "object": "need-co-d5b6157025b0",
+      "group_id": "co-d5b6157025b0",
+      "fact_ids": [
+        "f7"
+      ],
+      "target": "전시에 참여하거나 광고를 원하는 업체",
+      "content": "부스 예약 또는 광고 문의"
+    }
+  ],
+  "classifications": [
+    {
+      "group_id": "co-b7303691c058",
+      "field": "펫푸드",
+      "role": "role-co-b7303691c058",
+      "edge_id": "role-edge-co-b7303691c058"
+    },
+    {
+      "group_id": "co-f061249d119a",
+      "field": "펫푸드",
+      "role": "role-co-f061249d119a",
+      "edge_id": "role-edge-co-f061249d119a"
+    },
+    {
+      "group_id": "co-36da0d71a314",
+      "field": "펫푸드",
+      "role": "role-co-36da0d71a314",
+      "edge_id": "role-edge-co-36da0d71a314"
+    },
+    {
+      "group_id": "co-a1856c6f1c72",
+      "field": "기타",
+      "role": "role-co-a1856c6f1c72",
+      "edge_id": "role-edge-co-a1856c6f1c72"
+    },
+    {
+      "group_id": "co-9c68b544c41c",
+      "field": "펫푸드",
+      "role": "role-co-9c68b544c41c",
+      "edge_id": "role-edge-co-9c68b544c41c"
+    },
+    {
+      "group_id": "co-db98452dea4a",
+      "field": "용품",
+      "role": "role-co-db98452dea4a",
+      "edge_id": "role-edge-co-db98452dea4a"
+    },
+    {
+      "group_id": "co-c1299854f2b2",
+      "field": "헬스케어",
+      "role": "role-co-c1299854f2b2",
+      "edge_id": "role-edge-co-c1299854f2b2"
+    },
+    {
+      "group_id": "co-10bbe0b9dc25",
+      "field": "용품",
+      "role": "role-co-10bbe0b9dc25",
+      "edge_id": "role-edge-co-10bbe0b9dc25"
+    },
+    {
+      "group_id": "co-efbe2d82e6e5",
+      "field": "펫테크",
+      "role": "role-co-efbe2d82e6e5",
+      "edge_id": "role-edge-co-efbe2d82e6e5"
+    },
+    {
+      "group_id": "co-67a7743cdaba",
+      "field": "용품",
+      "role": "role-co-67a7743cdaba",
+      "edge_id": "role-edge-co-67a7743cdaba"
+    },
+    {
+      "group_id": "co-006f7b7db834",
+      "field": "펫푸드",
+      "role": "role-co-006f7b7db834",
+      "edge_id": "role-edge-co-006f7b7db834"
+    },
+    {
+      "group_id": "co-177f7f2d2b14",
+      "reason": "국제행사명 외에 제품·사업 역할 단서가 부족함"
+    },
+    {
+      "group_id": "co-65ab629ce21d",
+      "field": "용품",
+      "role": "role-co-65ab629ce21d",
+      "edge_id": "role-edge-co-65ab629ce21d"
+    },
+    {
+      "group_id": "co-48c5e1d53055",
+      "field": "펫푸드",
+      "role": "role-co-48c5e1d53055",
+      "edge_id": "role-edge-co-48c5e1d53055"
+    },
+    {
+      "group_id": "co-1be7bd7d0f6f",
+      "field": "용품",
+      "role": "role-co-1be7bd7d0f6f",
+      "edge_id": "role-edge-co-1be7bd7d0f6f"
+    },
+    {
+      "group_id": "co-f698b953921b",
+      "field": "펫푸드",
+      "role": "role-co-f698b953921b",
+      "edge_id": "role-edge-co-f698b953921b"
+    },
+    {
+      "group_id": "co-9db72ef16d60",
+      "field": "펫푸드",
+      "role": "role-co-9db72ef16d60",
+      "edge_id": "role-edge-co-9db72ef16d60"
+    },
+    {
+      "group_id": "co-b95a2b4b133f",
+      "field": "펫푸드",
+      "role": "role-co-b95a2b4b133f",
+      "edge_id": "role-edge-co-b95a2b4b133f"
+    },
+    {
+      "group_id": "co-12b071b1b6ae",
+      "field": "용품",
+      "role": "role-co-12b071b1b6ae",
+      "edge_id": "role-edge-co-12b071b1b6ae"
+    },
+    {
+      "group_id": "co-2bfb4f9904f7",
+      "field": "펫푸드",
+      "role": "role-co-2bfb4f9904f7",
+      "edge_id": "role-edge-co-2bfb4f9904f7"
+    },
+    {
+      "group_id": "co-d5b6157025b0",
+      "field": "기타",
+      "role": "role-co-d5b6157025b0",
+      "edge_id": "role-edge-co-d5b6157025b0"
+    },
+    {
+      "group_id": "co-a3e17bcb1df7",
+      "field": "용품",
+      "role": "role-co-a3e17bcb1df7",
+      "edge_id": "role-edge-co-a3e17bcb1df7"
+    },
+    {
+      "group_id": "co-61b4d86da422",
+      "field": "헬스케어",
+      "role": "role-co-61b4d86da422",
+      "edge_id": "role-edge-co-61b4d86da422"
+    },
+    {
+      "group_id": "co-c56f3bc5fd70",
+      "field": "용품",
+      "role": "role-co-c56f3bc5fd70",
+      "edge_id": "role-edge-co-c56f3bc5fd70"
+    },
+    {
+      "group_id": "co-c32585352611",
+      "field": "펫테크",
+      "role": "role-co-c32585352611",
+      "edge_id": "role-edge-co-c32585352611"
+    },
+    {
+      "group_id": "co-3ef3bebda7e1",
+      "field": "용품",
+      "role": "role-co-3ef3bebda7e1",
+      "edge_id": "role-edge-co-3ef3bebda7e1"
+    },
+    {
+      "group_id": "co-d093e7a4850c",
+      "reason": "등록상표 정보는 있으나 펫 제품별 역할 근거가 부족함"
+    },
+    {
+      "group_id": "co-aeb9543f9535",
+      "field": "펫푸드",
+      "role": "role-co-aeb9543f9535",
+      "edge_id": "role-edge-co-aeb9543f9535"
+    },
+    {
+      "group_id": "co-4ff67c8eb4a6",
+      "field": "용품",
+      "role": "role-co-4ff67c8eb4a6",
+      "edge_id": "role-edge-co-4ff67c8eb4a6"
+    },
+    {
+      "group_id": "co-4e6750b2ca08",
+      "field": "펫푸드",
+      "role": "role-co-4e6750b2ca08",
+      "edge_id": "role-edge-co-4e6750b2ca08"
+    },
+    {
+      "group_id": "co-a104c9881012",
+      "field": "용품",
+      "role": "role-co-a104c9881012",
+      "edge_id": "role-edge-co-a104c9881012"
+    },
+    {
+      "group_id": "co-73e966eb1b19",
+      "field": "펫푸드",
+      "role": "role-co-73e966eb1b19",
+      "edge_id": "role-edge-co-73e966eb1b19"
+    },
+    {
+      "group_id": "co-f026d61b4d15",
+      "field": "펫테크",
+      "role": "role-co-f026d61b4d15",
+      "edge_id": "role-edge-co-f026d61b4d15"
+    },
+    {
+      "group_id": "co-c47fbc5d87a1",
+      "field": "용품",
+      "role": "role-co-c47fbc5d87a1",
+      "edge_id": "role-edge-co-c47fbc5d87a1"
+    },
+    {
+      "group_id": "co-cc61fa8a5692",
+      "field": "헬스케어",
+      "role": "role-co-cc61fa8a5692",
+      "edge_id": "role-edge-co-cc61fa8a5692"
+    },
+    {
+      "group_id": "co-286c4a197f0d",
+      "field": "펫푸드",
+      "role": "role-co-286c4a197f0d",
+      "edge_id": "role-edge-co-286c4a197f0d"
+    },
+    {
+      "group_id": "co-74c96433204e",
+      "field": "용품",
+      "role": "role-co-74c96433204e",
+      "edge_id": "role-edge-co-74c96433204e"
+    },
+    {
+      "group_id": "co-da3365c5c556",
+      "field": "용품",
+      "role": "role-co-da3365c5c556",
+      "edge_id": "role-edge-co-da3365c5c556"
+    },
+    {
+      "group_id": "co-04076a8fea86",
+      "field": "펫푸드",
+      "role": "role-co-04076a8fea86",
+      "edge_id": "role-edge-co-04076a8fea86"
+    },
+    {
+      "group_id": "co-eaa032d203b8",
+      "field": "용품",
+      "role": "role-co-eaa032d203b8",
+      "edge_id": "role-edge-co-eaa032d203b8"
+    },
+    {
+      "group_id": "co-615f6543fe74",
+      "field": "용품",
+      "role": "role-co-615f6543fe74",
+      "edge_id": "role-edge-co-615f6543fe74"
+    },
+    {
+      "group_id": "co-6c99289ce941",
+      "field": "용품",
+      "role": "role-co-6c99289ce941",
+      "edge_id": "role-edge-co-6c99289ce941"
+    },
+    {
+      "group_id": "co-99230cb1bad3",
+      "field": "헬스케어",
+      "role": "role-co-99230cb1bad3",
+      "edge_id": "role-edge-co-99230cb1bad3"
+    },
+    {
+      "group_id": "co-c1e1d84f0d9b",
+      "field": "용품",
+      "role": "role-co-c1e1d84f0d9b",
+      "edge_id": "role-edge-co-c1e1d84f0d9b"
+    },
+    {
+      "group_id": "co-62f2e04afd42",
+      "field": "용품",
+      "role": "role-co-62f2e04afd42",
+      "edge_id": "role-edge-co-62f2e04afd42"
+    },
+    {
+      "group_id": "co-bf6cebb8bd9a",
+      "field": "용품",
+      "role": "role-co-bf6cebb8bd9a",
+      "edge_id": "role-edge-co-bf6cebb8bd9a"
+    },
+    {
+      "group_id": "co-6be501273692",
+      "field": "헬스케어",
+      "role": "role-co-6be501273692",
+      "edge_id": "role-edge-co-6be501273692"
+    },
+    {
+      "group_id": "co-e6700454d01f",
+      "field": "펫테크",
+      "role": "role-co-e6700454d01f",
+      "edge_id": "role-edge-co-e6700454d01f"
+    },
+    {
+      "group_id": "co-9aa8c8755561",
+      "field": "용품",
+      "role": "role-co-9aa8c8755561",
+      "edge_id": "role-edge-co-9aa8c8755561"
+    },
+    {
+      "group_id": "co-0d149033ef8c",
+      "field": "용품",
+      "role": "role-co-0d149033ef8c",
+      "edge_id": "role-edge-co-0d149033ef8c"
+    },
+    {
+      "group_id": "co-0b5f661e8e45",
+      "field": "용품",
+      "role": "role-co-0b5f661e8e45",
+      "edge_id": "role-edge-co-0b5f661e8e45"
+    },
+    {
+      "group_id": "co-928f3b7d32ff",
+      "field": "용품",
+      "role": "role-co-928f3b7d32ff",
+      "edge_id": "role-edge-co-928f3b7d32ff"
+    },
+    {
+      "group_id": "co-ec59fc09a6e4",
+      "field": "용품",
+      "role": "role-co-ec59fc09a6e4",
+      "edge_id": "role-edge-co-ec59fc09a6e4"
+    },
+    {
+      "group_id": "co-ccf528b39622",
+      "field": "기타",
+      "role": "role-co-ccf528b39622",
+      "edge_id": "role-edge-co-ccf528b39622"
+    },
+    {
+      "group_id": "co-b2d1d136f3ff",
+      "field": "펫푸드",
+      "role": "role-co-b2d1d136f3ff",
+      "edge_id": "role-edge-co-b2d1d136f3ff"
+    },
+    {
+      "group_id": "co-ada60c002af3",
+      "field": "용품",
+      "role": "role-co-ada60c002af3",
+      "edge_id": "role-edge-co-ada60c002af3"
+    },
+    {
+      "group_id": "co-248f824bde1f",
+      "field": "펫푸드",
+      "role": "role-co-248f824bde1f",
+      "edge_id": "role-edge-co-248f824bde1f"
+    },
+    {
+      "group_id": "co-c69ce868fa8c",
+      "reason": "업체명과 브랜드명만으로 주력 분야를 판단할 수 없음"
+    },
+    {
+      "group_id": "co-ed37d8b6cf40",
+      "field": "헬스케어",
+      "role": "role-co-ed37d8b6cf40",
+      "edge_id": "role-edge-co-ed37d8b6cf40"
+    },
+    {
+      "group_id": "co-3efc248438c8",
+      "field": "용품",
+      "role": "role-co-3efc248438c8",
+      "edge_id": "role-edge-co-3efc248438c8"
+    },
+    {
+      "group_id": "co-8a73aacb3d69",
+      "reason": "부스 번호와 명칭만으로 제품과 역할을 확인할 수 없음"
+    },
+    {
+      "group_id": "co-f04fffbbae27",
+      "field": "펫테크",
+      "role": "role-co-f04fffbbae27",
+      "edge_id": "role-edge-co-f04fffbbae27"
+    },
+    {
+      "group_id": "co-45860756c4a0",
+      "field": "펫푸드",
+      "role": "role-co-45860756c4a0",
+      "edge_id": "role-edge-co-45860756c4a0"
+    },
+    {
+      "group_id": "co-ec638750d973",
+      "field": "용품",
+      "role": "role-co-ec638750d973",
+      "edge_id": "role-edge-co-ec638750d973"
+    },
+    {
+      "group_id": "co-5ed476c10ad7",
+      "field": "헬스케어",
+      "role": "role-co-5ed476c10ad7",
+      "edge_id": "role-edge-co-5ed476c10ad7"
+    },
+    {
+      "group_id": "co-5fdbafeb1e52",
+      "field": "펫테크",
+      "role": "role-co-5fdbafeb1e52",
+      "edge_id": "role-edge-co-5fdbafeb1e52"
+    },
+    {
+      "group_id": "co-452583eb25b3",
+      "field": "용품",
+      "role": "role-co-452583eb25b3",
+      "edge_id": "role-edge-co-452583eb25b3"
+    },
+    {
+      "group_id": "co-72f47f9be737",
+      "field": "헬스케어",
+      "role": "role-co-72f47f9be737",
+      "edge_id": "role-edge-co-72f47f9be737"
+    },
+    {
+      "group_id": "co-d7169b54ce6a",
+      "field": "용품",
+      "role": "role-co-d7169b54ce6a",
+      "edge_id": "role-edge-co-d7169b54ce6a"
+    },
+    {
+      "group_id": "co-315f5b15af43",
+      "field": "용품",
+      "role": "role-co-315f5b15af43",
+      "edge_id": "role-edge-co-315f5b15af43"
+    },
+    {
+      "group_id": "co-8e0f8231f3c2",
+      "reason": "포괄적인 케어 제품 문구만 있어 구체적인 역할은 불명확함"
+    },
+    {
+      "group_id": "co-3951efd30b5c",
+      "field": "헬스케어",
+      "role": "role-co-3951efd30b5c",
+      "edge_id": "role-edge-co-3951efd30b5c"
+    },
+    {
+      "group_id": "co-658fb72b0e6d",
+      "field": "펫푸드",
+      "role": "role-co-658fb72b0e6d",
+      "edge_id": "role-edge-co-658fb72b0e6d"
+    },
+    {
+      "group_id": "co-e62cd4984a47",
+      "field": "펫푸드",
+      "role": "role-co-e62cd4984a47",
+      "edge_id": "role-edge-co-e62cd4984a47"
+    },
+    {
+      "group_id": "co-9608a7a3fee8",
+      "reason": "명칭만으로 제품과 사업 역할을 특정할 수 없음"
+    },
+    {
+      "group_id": "co-9a5b5059706b",
+      "field": "펫푸드",
+      "role": "role-co-9a5b5059706b",
+      "edge_id": "role-edge-co-9a5b5059706b"
+    },
+    {
+      "group_id": "co-1f0b48671854",
+      "field": "헬스케어",
+      "role": "role-co-1f0b48671854",
+      "edge_id": "role-edge-co-1f0b48671854"
+    },
+    {
+      "group_id": "co-7bac667867a1",
+      "field": "헬스케어",
+      "role": "role-co-7bac667867a1",
+      "edge_id": "role-edge-co-7bac667867a1"
+    },
+    {
+      "group_id": "co-710a0b9cf39a",
+      "field": "용품",
+      "role": "role-co-710a0b9cf39a",
+      "edge_id": "role-edge-co-710a0b9cf39a"
+    },
+    {
+      "group_id": "co-3200a02e335e",
+      "field": "용품",
+      "role": "role-co-3200a02e335e",
+      "edge_id": "role-edge-co-3200a02e335e"
+    },
+    {
+      "group_id": "co-3e87da816d13",
+      "field": "펫푸드",
+      "role": "role-co-3e87da816d13",
+      "edge_id": "role-edge-co-3e87da816d13"
+    },
+    {
+      "group_id": "co-7a854df27518",
+      "field": "용품",
+      "role": "role-co-7a854df27518",
+      "edge_id": "role-edge-co-7a854df27518"
+    },
+    {
+      "group_id": "co-4704f3b19d55",
+      "field": "헬스케어",
+      "role": "role-co-4704f3b19d55",
+      "edge_id": "role-edge-co-4704f3b19d55"
+    },
+    {
+      "group_id": "co-edc7922f4b0b",
+      "field": "헬스케어",
+      "role": "role-co-edc7922f4b0b",
+      "edge_id": "role-edge-co-edc7922f4b0b"
+    },
+    {
+      "group_id": "co-a4d99671e12b",
+      "reason": "명칭만으로 제품과 사업 역할을 특정할 수 없음"
+    },
+    {
+      "group_id": "co-c7308813fe4e",
+      "field": "펫푸드",
+      "role": "role-co-c7308813fe4e",
+      "edge_id": "role-edge-co-c7308813fe4e"
+    },
+    {
+      "group_id": "co-60ba8d414c1f",
+      "field": "용품",
+      "role": "role-co-60ba8d414c1f",
+      "edge_id": "role-edge-co-60ba8d414c1f"
+    },
+    {
+      "group_id": "co-942bef99edce",
+      "field": "펫푸드",
+      "role": "role-co-942bef99edce",
+      "edge_id": "role-edge-co-942bef99edce"
+    },
+    {
+      "group_id": "co-b95a2b4b133f",
+      "field": "용품",
+      "role": "role-co-b95a2b4b133f",
+      "edge_id": "supplies-co-b95a2b4b133f"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "proposal-co-48c5e1d53055",
+      "group_id": "co-48c5e1d53055",
+      "edge_id": "support-co-48c5e1d53055",
+      "source_ids": [
+        "krei"
+      ],
+      "condition": "브랜드가 제품 사양을 이미 정했는지 확인한다.",
+      "need": "맞춤 생산을 맡길 브랜드와 배합 설계·승인 책임을 합의할 가능성이 있다.",
+      "partner": "반려동물 식품 브랜드",
+      "plan": "사양이 정해져 있으면 위탁생산, 설계가 필요하면 공동 개발의 역할을 협의한다.",
+      "reason": "카탈로그에 OEM·ODM이 모두 보인다. 공개 연구는 두 방식의 설계 주체 차이를 설명한다.",
+      "uncertainty": "현재 주문 접수 여부와 실제 설계 제공 범위가 확인되지 않았다.",
+      "question": "배합 설계와 최종 승인 책임을 각각 누가 맡을 수 있는가?",
+      "change": "조건 구체화",
+      "delta": "기존 가설도 공동 개발과 위탁생산을 제안했다. 주문자가 사양을 제시하는지에 따라 협업 형태를 나누었다.",
+      "applicability": [
+        {
+          "edge_id": "support-co-48c5e1d53055",
+          "source_id": "krei",
+          "field": "펫푸드",
+          "scope": "2023년 국내 펫푸드 제조·위탁생산 조사",
+          "status": "적용",
+          "reason": "카탈로그에 OEM·ODM이 모두 보인다. 공개 연구는 두 방식의 설계 주체 차이를 설명한다."
+        }
+      ]
+    },
+    {
+      "id": "proposal-co-928f3b7d32ff",
+      "group_id": "co-928f3b7d32ff",
+      "edge_id": "support-co-928f3b7d32ff",
+      "source_ids": [
+        "cdc"
+      ],
+      "condition": "그릇과 스탠드를 한 세트로 판매하고 세척 가능 부품을 표시할 경우",
+      "need": "식기세척기 사용이 가능한 부품을 확인해 포장에 구분할 가능성이 있다.",
+      "partner": "반려동물 용품 표시·시험 서비스 업체",
+      "plan": "그릇과 스탠드의 세척 적합 범위를 따로 확인하고 표시를 협의한다.",
+      "reason": "카탈로그에는 세척 가능 문구가 있다. 공개 지침은 해당 표시가 있는 품목을 세척기 사용 대상으로 구분한다.",
+      "uncertainty": "카탈로그 문구가 어떤 부품까지 적용되는지 확인되지 않았다.",
+      "question": "식기세척기 사용 적합 문구는 그릇만을 가리키는가?",
+      "change": "신규",
+      "delta": "기존 저장 가설이 없던 그룹에서 부품별 표시 조건을 추가했다.",
+      "applicability": [
+        {
+          "edge_id": "support-co-928f3b7d32ff",
+          "source_id": "cdc",
+          "field": "용품",
+          "scope": "미국 가정의 반려동물 식기 관리 안내",
+          "status": "적용",
+          "reason": "카탈로그에는 세척 가능 문구가 있다. 공개 지침은 해당 표시가 있는 품목을 세척기 사용 대상으로 구분한다."
+        }
+      ]
+    },
+    {
+      "id": "proposal-co-7bac667867a1",
+      "group_id": "co-7bac667867a1",
+      "edge_id": "support-co-7bac667867a1",
+      "source_ids": [
+        "vohc",
+        "vohc-size"
+      ],
+      "condition": "규격별 구강관리 효능을 외부 심사나 시험으로 확인하려는 경우",
+      "need": "규격과 표시 대상별로 필요한 근거 자료를 정리할 가능성이 있다.",
+      "partner": "수의 구강 제품 시험·평가 기관",
+      "plan": "치태와 치석 중 어떤 주장을 평가할지, 제품 규격과 반려견 체중 범위를 협의한다.",
+      "reason": "카탈로그는 여러 규격을 소개한다. VOHC는 평가 주장과 규격별 근거 적용 조건을 구분한다.",
+      "uncertainty": "심사 신청 의사나 인증 성과는 확인되지 않았다.",
+      "question": "측정하려는 구강관리 효과와 각 칫솔 규격의 대상 범위는 무엇인가?",
+      "change": "신규",
+      "delta": "유통·프로모션 중심의 기존 가설에 제품 평가 조건을 별도로 추가했다.",
+      "applicability": [
+        {
+          "edge_id": "support-co-7bac667867a1",
+          "source_id": "vohc",
+          "field": "헬스케어",
+          "scope": "VOHC 구강 제품 심사 제도",
+          "status": "적용",
+          "reason": "카탈로그는 여러 규격을 소개한다. VOHC는 평가 주장과 규격별 근거 적용 조건을 구분한다."
+        },
+        {
+          "edge_id": "support-co-7bac667867a1",
+          "source_id": "vohc-size",
+          "field": "헬스케어",
+          "scope": "VOHC 제품군 심사 안내",
+          "status": "적용",
+          "reason": "카탈로그는 여러 규격을 소개한다. VOHC는 평가 주장과 규격별 근거 적용 조건을 구분한다."
+        }
+      ]
+    },
+    {
+      "id": "proposal-co-5fdbafeb1e52",
+      "group_id": "co-5fdbafeb1e52",
+      "edge_id": "support-co-5fdbafeb1e52",
+      "source_ids": [
+        "epa"
+      ],
+      "condition": "입자 및 냄새 제거 성능을 모두 표시하려는 경우",
+      "need": "입자 여과와 기체·냄새 제거를 구분해 검증할 가능성이 있다.",
+      "partner": "공기청정 기기 성능 시험기관",
+      "plan": "입자 제거와 냄새 제거 시험의 측정 대상과 적용 범위를 협의한다.",
+      "reason": "카탈로그에는 헤파 필터와 냄새 안내가 같이 있다. EPA 지침은 입자 지표와 기체 여과를 구분한다.",
+      "uncertainty": "별도 기체 여과 매체와 시험 결과는 확인되지 않았다.",
+      "question": "입자 여과 이외의 필터가 있으며 냄새 제거를 별도로 측정했는가?",
+      "change": "신규",
+      "delta": "기존 저장 가설이 없던 그룹에 입자·냄새 성능의 별도 확인 조건을 추가했다.",
+      "applicability": [
+        {
+          "edge_id": "support-co-5fdbafeb1e52",
+          "source_id": "epa",
+          "field": "펫테크",
+          "scope": "미국 가정용 공기청정 기기 안내",
+          "status": "적용",
+          "reason": "카탈로그에는 헤파 필터와 냄새 안내가 같이 있다. EPA 지침은 입자 지표와 기체 여과를 구분한다."
+        }
+      ]
+    }
+  ],
+  "request_intents": [
+    {
+      "group_id": "co-a1856c6f1c72",
+      "fact_id": "f7",
+      "intent": "명시 요청",
+      "target_quote": "봉사신청",
+      "content_quote": "정기후원",
+      "target": "후원자·봉사자·입양 또는 임시 보호 희망자",
+      "content": "후원·봉사·입양 또는 임시 보호 참여"
+    },
+    {
+      "group_id": "co-d5b6157025b0",
+      "fact_id": "f7",
+      "intent": "명시 요청",
+      "target_quote": "booth booking",
+      "content_quote": "advertising opportunities",
+      "target": "전시에 참여하거나 광고를 원하는 업체",
+      "content": "부스 예약 또는 광고 문의"
+    },
+    {
+      "group_id": "co-48c5e1d53055",
+      "fact_id": "f8",
+      "intent": "일반 교류"
+    },
+    {
+      "group_id": "co-3e87da816d13",
+      "fact_id": "f6",
+      "intent": "소비자 안내"
+    },
+    {
+      "group_id": "co-f698b953921b",
+      "fact_id": "f7",
+      "intent": "과거 제휴"
+    }
+  ]
+}

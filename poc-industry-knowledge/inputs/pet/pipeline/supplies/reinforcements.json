@@ -1,0 +1,22 @@
+[
+  {
+    "candidate_id": "lefu-contract",
+    "reason": "KREI 주 51의 주문자 위탁생산·제조사 설계 구분을 반영해 위탁 제조 역할을 별도 추가한다.",
+    "concepts": [
+      {
+        "id": "role-contract-manufacturer",
+        "kind": "role",
+        "name": "펫푸드 위탁 제조 주체",
+        "definition": "다른 브랜드의 제품을 위탁 생산하는 제조 주체. 제조사의 배합 설계 참여 범위는 별도로 확인한다.",
+        "fields": [
+          "펫푸드"
+        ],
+        "source_ids": [
+          "krei"
+        ],
+        "ai_generated": true
+      }
+    ],
+    "edges": []
+  }
+]
