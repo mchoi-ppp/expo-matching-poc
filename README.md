@@ -1,4 +1,4 @@
-# Expo Matching Solution
+# Expo Matching PoC
 
 박람회 참가 업체의 니즈를 파악하고, 적합한 업체 간 비즈니스 미팅을 주선하기 위한 솔루션의 PoC(개념 검증) 프로젝트입니다.
 
@@ -49,8 +49,8 @@
 이 저장소는 Private이므로 접근 권한이 있는 GitHub 계정의 인증이 필요합니다. 원본과 전체 페이지 이미지가 포함되어 있어 내려받는 용량이 큽니다.
 
 ```sh
-git clone https://github.com/mchoi-ppp/expo-matching-solution.git
-cd expo-matching-solution
+git clone https://github.com/mchoi-ppp/expo-matching-poc.git
+cd expo-matching-poc
 ```
 
 ### 2. 산업 지식 검토 도구 실행
