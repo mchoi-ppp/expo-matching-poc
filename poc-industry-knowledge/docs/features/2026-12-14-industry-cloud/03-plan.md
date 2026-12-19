@@ -6,7 +6,7 @@
 
 **Tech Stack:** Python 표준 라이브러리, Cloudflare Workers·Durable Objects, 기존 Wrangler 인증.
 
-**Spec:** [외부 접속 설계](../specs/2026-12-14-industry-cloud-design.md)
+**Spec:** [외부 접속 설계](02-spec.md)
 
 ## 작업
 

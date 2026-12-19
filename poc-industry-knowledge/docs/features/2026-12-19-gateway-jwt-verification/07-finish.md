@@ -22,11 +22,11 @@
 `python3 scripts/check_design_docs.py` 실행 결과 (병합 후 `main`):
 
 ```
-OK    docs/design/components/cloud-review.md
-OK    docs/design/components/cloudflare-deploy.md
-OK    docs/design/components/gateway.md
-OK    docs/design/containers.md
-OK    docs/design/overview.md
+OK    poc-industry-knowledge/poc-industry-knowledge/docs/design/components/cloud-review.md
+OK    poc-industry-knowledge/poc-industry-knowledge/docs/design/components/cloudflare-deploy.md
+OK    poc-industry-knowledge/poc-industry-knowledge/docs/design/components/gateway.md
+OK    poc-industry-knowledge/poc-industry-knowledge/docs/design/containers.md
+OK    poc-industry-knowledge/poc-industry-knowledge/docs/design/overview.md
 ```
 
 이 기능으로 갱신한 문서는 `gateway.md`(검증 항목과 키 캐시), `cloudflare-deploy.md`(설정 값 5개), `containers.md`, `overview.md`다. 코드 변경 뒤 모두 다시 검토해 기록했다.

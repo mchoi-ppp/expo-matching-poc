@@ -26,7 +26,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-DESIGN = REPO / "docs/design"
+DESIGN_DIRS = [REPO / "docs/design", *sorted(REPO.glob("poc-*/docs/design"))]
 
 
 def parse_doc(path):
@@ -63,7 +63,7 @@ def fingerprint(covers):
 
 
 def all_docs():
-    return sorted(p for p in DESIGN.rglob("*.md") if p.name != "README.md")
+    return sorted(p for d in DESIGN_DIRS for p in d.rglob("*.md") if p.name != "README.md")
 
 
 def status(path):

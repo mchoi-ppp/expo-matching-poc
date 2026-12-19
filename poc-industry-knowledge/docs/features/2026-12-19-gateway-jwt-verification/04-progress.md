@@ -16,7 +16,7 @@
 - `poc-industry-knowledge/deploy_cloudflare.py`: 설정 값 2개 추가, 바인딩 2개 추가
 - `poc-industry-knowledge/.env.example`
 - `poc-industry-knowledge/tests/gateway.test.mjs`, `tests/test_deploy_settings.py`
-- `docs/design/components/gateway.md`, `cloudflare-deploy.md`, `docs/design/containers.md`, `overview.md`
+- `poc-industry-knowledge/poc-industry-knowledge/docs/design/components/gateway.md`, `cloudflare-deploy.md`, `poc-industry-knowledge/poc-industry-knowledge/docs/design/containers.md`, `overview.md`
 - `poc-industry-knowledge/README.md`
 
 ## 후속 조치가 필요한 것

@@ -51,7 +51,7 @@
 
 ## 현재 상태
 
-- 2026-12-13에 [첫 PoC 설계와 완료 기준](superpowers/specs/2026-12-13-pet-industry-knowledge-design.md#완료-기준)을 승인했다. 기존 88개 그룹을 모두 처리하고 네 분야에서 각각 다른 대표 그룹의 근거를 추적한다. 최소 두 분야에서 각각 한 건 이상 새로운 설명이나 구체화된 조건을 확인해야 한다.
+- 2026-12-13에 [첫 PoC 설계와 완료 기준](../poc-industry-knowledge/docs/features/2026-12-13-pet-industry-knowledge/02-spec.md#완료-기준)을 승인했다. 기존 88개 그룹을 모두 처리하고 네 분야에서 각각 다른 대표 그룹의 근거를 추적한다. 최소 두 분야에서 각각 한 건 이상 새로운 설명이나 구체화된 조건을 확인해야 한다.
 
 - [전체 처리 결과](../poc-catalog-analysis/review/full/summary.md)와 [저장 데이터](../poc-catalog-analysis/review/full/assets/data.js)에는 이미지 261장(273페이지)에서 추출한 88개 그룹이 있다. 이 중 25개 그룹에 `참가업체` 표기가 있다. 나머지 그룹의 참가 여부는 이 분류만으로 판단할 수 없다.
 - [추출 항목](../poc-catalog-analysis/review_api.py) 703건의 상태는 `확인` 481건, 해석 불확실 153건, 미기재 68건, 판독 불가 1건이다. [자동 검사](../poc-catalog-analysis/review_group_api.py)는 값이 있고 인용문이 인식된 원문에 있는지 살핀다. 해석의 정확성까지 보장하지 않는다.
@@ -59,7 +59,7 @@
 - 협업 가설 69건 중 20건에는 근거가 일부만 연결됐고, 4건에는 연결된 근거가 없다. 전체 자동 점검에서는 인용문 불일치 등을 포함한 출처 연결 오류 138건을 보고했다.
 - [평가표](../poc-catalog-analysis/review/full/review.csv) 1,033건은 모두 `미검토`로 기록돼 있다. 이번에는 코드와 저장 결과, 일부 원문 이미지를 대조했다. 분석을 재실행하거나 전체 추출 정확도를 검증하지는 않았다.
 - **산업 지식 PoC**는 기존 88개 그룹을 불러오고 공개 자료 19건과 용어 51개를 정리했다. 81개 그룹에 분야·역할을 연결했고 7개에는 미확정 사유를 기록했다. 네 분야에서 협업 가설을 한 건씩 검토 화면에 표시했다. [실행 방법](../poc-industry-knowledge/README.md) · [검증 결과](../poc-industry-knowledge/local/acceptance.md)
-- **단계별 파이프라인 검증**은 펫푸드에서 정의한 공통 제조 역할을 반려동물 용품 표본에 재사용했다. 두 실행은 각각 7단계를 완료했다. 이 결과는 종전 88개 그룹의 기본 DB와 별도로 저장했다. [파이프라인과 시각화 설계](superpowers/specs/2026-12-14-industry-knowledge-pipeline-design.md) · [확장 검증 결과](../poc-industry-knowledge/local/pipeline/acceptance.md)
+- **단계별 파이프라인 검증**은 펫푸드에서 정의한 공통 제조 역할을 반려동물 용품 표본에 재사용했다. 두 실행은 각각 7단계를 완료했다. 이 결과는 종전 88개 그룹의 기본 DB와 별도로 저장했다. [파이프라인과 시각화 설계](../poc-industry-knowledge/docs/features/2026-12-14-industry-knowledge-pipeline/02-spec.md) · [확장 검증 결과](../poc-industry-knowledge/local/pipeline/acceptance.md)
 
 ## 미결 사항
 
@@ -82,4 +82,4 @@
 ### 추가로 결정할 내용
 
 - 이번 PoC는 조사 세션에서 정리한 JSON을 로컬에 가져왔다. 제품화 단계의 조사 모델·도구와 운영 비용은 별도로 정한다.
-- 실제 사업 성과와 타 산업 적용은 이후 범위다. 구현과 검증 기록은 [구현 계획](superpowers/plans/2026-12-13-industry-knowledge.md)에 남겼다.
+- 실제 사업 성과와 타 산업 적용은 이후 범위다. 구현과 검증 기록은 [구현 계획](../poc-industry-knowledge/docs/features/2026-12-13-pet-industry-knowledge/03-plan.md)에 남겼다.

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-FEATURES = REPO / "docs/superpowers/features"
+FEATURE_DIRS = [REPO / "docs/features", *sorted(REPO.glob("poc-*/docs/features"))]
 
 STAGES = {
     "01-brainstorm.md": "brainstorming",
@@ -23,11 +23,12 @@ STAGES = {
 
 
 def main():
-    if not FEATURES.is_dir():
-        print(f"기능 폴더가 없습니다: {FEATURES.relative_to(REPO)}")
+    folders = sorted(p for d in FEATURE_DIRS if d.is_dir() for p in d.iterdir() if p.is_dir())
+    if not folders:
+        print("기능 폴더가 없습니다: docs/features, poc-*/docs/features")
         return 0
     warned = 0
-    for folder in sorted(p for p in FEATURES.iterdir() if p.is_dir()):
+    for folder in folders:
         missing = [f"{name}({label})" for name, label in STAGES.items()
                    if not (folder / name).is_file()]
         rel = folder.relative_to(REPO)

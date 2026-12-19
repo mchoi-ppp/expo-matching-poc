@@ -11,7 +11,7 @@ reviewed_hash: e11c2afccd808f47
 
 # 카탈로그 분석 (C4 2단계)
 
-`poc-catalog-analysis`는 `data/`의 스캔 이미지(JPEG 261장)를 읽어 업체별 사실과 근거를 뽑고, 사람이 검토할 정적 화면(`review/full/`)을 만듭니다. 산업 지식 쪽(`poc-industry-knowledge`)은 이 결과를 입력으로 읽습니다. 그 경계는 [components/catalog-output-contract.md](components/catalog-output-contract.md)에 따로 적습니다.
+`poc-catalog-analysis`는 `data/`의 스캔 이미지(JPEG 261장)를 읽어 업체별 사실과 근거를 뽑고, 사람이 검토할 정적 화면(`review/full/`)을 만듭니다. 산업 지식 쪽(`poc-industry-knowledge`)은 이 결과를 입력으로 읽습니다. 그 경계는 [components/catalog-output-contract.md](../../../docs/design/catalog-output-contract.md)에 따로 적습니다.
 
 ## 실행 단위
 
@@ -85,5 +85,5 @@ flowchart LR
 
 ## 관련 문서
 
-- 산출물 계약: [components/catalog-output-contract.md](components/catalog-output-contract.md)
-- 산업 지식 쪽 구조: [containers.md](containers.md)
+- 산출물 계약: [components/catalog-output-contract.md](../../../docs/design/catalog-output-contract.md)
+- 산업 지식 쪽 구조: [containers.md](../../../poc-industry-knowledge/docs/design/containers.md)

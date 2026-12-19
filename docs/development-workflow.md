@@ -22,7 +22,7 @@
 
 ## A. 새 기능 개발
 
-폴더: `docs/superpowers/features/<YYYY-MM-DD>-<기능명>/`
+폴더: `<PoC 폴더>/docs/features/<YYYY-MM-DD>-<기능명>/` (여러 PoC에 걸치면 `docs/features/`)
 
 ### 1. 시작
 - [ ] 기능 폴더를 만든다.
@@ -85,7 +85,7 @@
 - [ ] 외부 사실(한도, 사양)은 출처 링크와 확인 날짜를 함께 적는다.
 - [ ] 문서를 고친 뒤 `--stamp <문서>`로 기록한다.
 - [ ] 다이어그램이 필요하면 Mermaid를 문서 본문에 직접 쓴다. 시각화가 필요할 때만 Archify로 HTML을 만들어 `docs/site/`에 둔다 (커밋하지 않음).
-- [ ] HTML이 필요하면 markdown-html-skills로 `docs/design/`을 변환해 `docs/site/`에 둔다.
+- [ ] HTML이 필요하면 markdown-html-skills로 설계 문서를 변환해 `docs/site/`에 둔다 (`docs/design/`과 `poc-*/docs/design/`).
 - [ ] 문서 변경만 `/commit`으로 커밋한다.
 
 ---

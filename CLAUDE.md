@@ -15,7 +15,7 @@
 
 superpowers로 기능을 개발할 때 각 단계의 산출물을 기능 폴더에 남깁니다.
 
-위치: `docs/superpowers/features/<YYYY-MM-DD>-<기능명>/`
+위치: `<PoC 폴더>/docs/features/<YYYY-MM-DD>-<기능명>/` (예: `poc-industry-knowledge/docs/features/...`). 여러 PoC에 걸친 기능만 `docs/features/`에 둡니다.
 
 | 파일 | 단계 | 기록할 내용 |
 |---|---|---|
@@ -25,7 +25,7 @@ superpowers로 기능을 개발할 때 각 단계의 산출물을 기능 폴더�
 | `04-progress.md` | executing-plans, subagent-driven-development, 디버깅 | 구현 결과, 커밋 해시, 바뀐 파일, 버그의 증상과 원인 |
 | `05-verification.md` | verification-before-completion | 실행한 명령, 실제 출력 요약, 통과 여부 |
 | `06-review.md` | requesting-code-review, receiving-code-review | 지적 사항, 반영 여부, 반영하지 않은 이유 |
-| `07-finish.md` | finishing-a-development-branch | 병합 방식, 남은 일, 설계 문서(`docs/design/`) 갱신 여부 |
+| `07-finish.md` | finishing-a-development-branch | 병합 방식, 남은 일, 설계 문서 갱신 여부 |
 
 규칙:
 - 기록은 **단계가 끝날 때** 씁니다. 구현 중간에 태스크마다 쓰지 않습니다.
@@ -34,7 +34,12 @@ superpowers로 기능을 개발할 때 각 단계의 산출물을 기능 폴더�
 - 코드가 바뀌었으면 `07-finish.md`에 `python3 scripts/check_design_docs.py` 결과를 적고, 관련 설계 문서를 갱신합니다.
 - 점검: `python3 scripts/check_feature_docs.py`로 빠진 산출물을 확인합니다. 경고만 합니다.
 
-## 설계 문서 (`docs/design/`)
+## 문서 위치
+
+- 최상위 `docs/`: 전체에 영향을 주는 문서만 둡니다 (요구사항, 개발 흐름, 설계 규칙 `docs/design/README.md`, PoC 사이의 산출물 계약).
+- 각 PoC 폴더의 `docs/`: 그 PoC의 설계 문서(`design/`)와 기능 문서(`features/`)를 둡니다.
+
+## 설계 문서
 
 - 원본은 Markdown이고, HTML은 필요할 때만 `docs/site/`에 만듭니다. 커밋하지 않습니다.
 - 자세한 규칙은 `docs/design/README.md`를 따릅니다.
@@ -42,6 +47,6 @@ superpowers로 기능을 개발할 때 각 단계의 산출물을 기능 폴더�
 ## 다이어그램 (Archify)
 
 - Archify 스킬로 만든 다이어그램은 최종 HTML만 `docs/site/`에 둡니다. 스킬 기본 출력 폴더인 `.archify/`는 작업용이고 `.gitignore`에 있습니다.
-- 다이어그램의 원본 JSON(`candidate.json`)은 커밋하지 않습니다. 설계 내용의 원본은 여전히 `docs/design/`의 Markdown입니다.
+- 다이어그램의 원본 JSON(`candidate.json`)은 커밋하지 않습니다. 설계 내용의 원본은 여전히 `docs/design/`과 `poc-*/docs/design/`의 Markdown입니다.
 - 다이어그램을 설계 문서에 반영할 때는 Markdown 본문을 먼저 고치고, 그 뒤 `check_design_docs.py --stamp`로 기록합니다.
 - Archify의 업데이트 확인을 끄려면 `ARCHIFY_UPDATE_CHECK_DISABLED=1`을 설정합니다.

@@ -8,7 +8,7 @@
 
 **기술 제안**　Python 표준 라이브러리의 `json`, `sqlite3`, `http.server`, `unittest`와 HTML·CSS·SVG를 사용한다. 별도 유료 API를 연결하지 않고 조사 세션에서 만든 JSON을 가져온다.
 
-**설계**　[2026-12-13 승인된 설계와 완료 기준](../specs/2026-12-13-pet-industry-knowledge-design.md) · [개발 요구사항](../../REQUIREMENTS.md)
+**설계**　[2026-12-13 승인된 설계와 완료 기준](02-spec.md) · [개발 요구사항](../../../../docs/REQUIREMENTS.md)
 
 **상태**　작업별 구현·독립 검토와 전체 통합 검토를 완료했다. 실제 공개 자료를 반영한 자동 감사와 전체 테스트 53개가 통과했다.
 
@@ -275,5 +275,5 @@ def test_pet_evidence(self):
 
 ## 통합 검토
 
-명시 요청 화면에서 카탈로그 인용, AI 해석 여부, 사람의 검토 상태를 각각 표시했다. 수정 후 전체 검사 53개와 실제 자료 자동 감사를 다시 통과했다. [검증 결과](../../../poc-industry-knowledge/local/acceptance.md)
+명시 요청 화면에서 카탈로그 인용, AI 해석 여부, 사람의 검토 상태를 각각 표시했다. 수정 후 전체 검사 53개와 실제 자료 자동 감사를 다시 통과했다. [검증 결과](../../../local/acceptance.md)
 

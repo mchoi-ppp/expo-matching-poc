@@ -1,6 +1,6 @@
 # 박람회 참가 업체의 잠재 니즈를 설명하는 산업 지식 PoC
 
-2026-12-13 · 독립 설계 검토 완료 · 사용자 설계 승인 · [개발 요구사항](../../REQUIREMENTS.md)
+2026-12-13 · 독립 설계 검토 완료 · 사용자 설계 승인 · [개발 요구사항](../../../../docs/REQUIREMENTS.md)
 
 **공개 산업 지식을 더하면 어떤 협업이 왜 가능한지 카탈로그만 읽었을 때보다 구체적으로 설명할 수 있을까?** 한 업체를 선택하면 카탈로그에서 확인한 내용, 산업 지식이 더해 준 설명, 아직 모르는 점을 구분해 볼 수 있어야 한다.
 
@@ -29,7 +29,7 @@
 
 | 구분 | 예시 |
 | --- | --- |
-| 카탈로그에 있는 내용 | [맞춤 생산 안내](../../../poc-catalog-analysis/review/full/assets/evidence/05ab9e6b31b8fd51cfe2.jpg)에 OEM과 ODM이 함께 표기돼 있다. [교류·협력 문구](../../../poc-catalog-analysis/review/full/assets/evidence/e09fceaedfb5f8836e59.jpg)는 구체적인 모집 대상을 밝히지 않는다. |
+| 카탈로그에 있는 내용 | [맞춤 생산 안내](../../../../poc-catalog-analysis/review/full/assets/evidence/05ab9e6b31b8fd51cfe2.jpg)에 OEM과 ODM이 함께 표기돼 있다. [교류·협력 문구](../../../../poc-catalog-analysis/review/full/assets/evidence/e09fceaedfb5f8836e59.jpg)는 구체적인 모집 대상을 밝히지 않는다. |
 | 기존 AI 가설 | 간식 브랜드나 유통사와 공동 개발 또는 위탁생산이 가능하다고 추론했다. |
 | 공개 지식이 더하는 구분 | [한국농촌경제연구원 펫푸드 산업 연구](https://repository.krei.re.kr/handle/2018.oak/30744) 3장 주 51은 주문자가 사양을 제시하는 생산과 제조사가 설계에 참여하는 생산을 구별한다. |
 | 보강한 가설 | 맞춤 생산을 맡길 브랜드를 찾을 가능성이 있다. 사양이 정해진 브랜드라면 위탁생산, 제품 설계도 필요한 브랜드라면 공동 개발을 논의할 수 있다. |
@@ -39,9 +39,9 @@
 
 ### 기존 자료와 산업 지식을 연결하는 기준
 
-- [전체 분석 결과](../../../poc-catalog-analysis/review/full/assets/data.js)의 그룹, 문서별 역할, 추출값, 원문 인용·위치, 기존 가설을 읽는다. [기존 검토 화면](../../../poc-catalog-analysis/review/full/index.html)과 원본·평가 기록은 그대로 보존한다. 출처 확인에는 그룹과 항목의 식별자를 함께 쓴다.
-- 그룹은 자료를 묶은 단위다. 88개 중 25개에만 `참가업체` 표기가 있다. 법인·브랜드·제품과 박람회 참가 여부를 별도로 다룬다. 같은 이름만으로 두 주체를 합치지 않는다. [아르밀 소개](../../../poc-catalog-analysis/review/full/assets/evidence/c8618393baeda8653e30.jpg)처럼 관계가 명시되면 브랜드와 운영사를 연결한다.
-- [기존 자동 검사](../../../poc-catalog-analysis/review_group_api.py)의 `확인`은 원문 인용을 찾았다는 신호다. 해당 인용이 주체와 설명을 실제로 뒷받침하는지 구분한다. [첫 구매 할인](../../../poc-catalog-analysis/review/full/assets/evidence/73b0ab338e87d4102774.jpg)은 소비자 안내로, [기존 제휴 문구](../../../poc-catalog-analysis/review/full/assets/evidence/49bb3defb962574bcdd4.jpg)는 관계 단서로 다룬다. 두 문구 모두 신규 거래 요청으로 쓰지 않는다.
+- [전체 분석 결과](../../../../poc-catalog-analysis/review/full/assets/data.js)의 그룹, 문서별 역할, 추출값, 원문 인용·위치, 기존 가설을 읽는다. [기존 검토 화면](../../../../poc-catalog-analysis/review/full/index.html)과 원본·평가 기록은 그대로 보존한다. 출처 확인에는 그룹과 항목의 식별자를 함께 쓴다.
+- 그룹은 자료를 묶은 단위다. 88개 중 25개에만 `참가업체` 표기가 있다. 법인·브랜드·제품과 박람회 참가 여부를 별도로 다룬다. 같은 이름만으로 두 주체를 합치지 않는다. [아르밀 소개](../../../../poc-catalog-analysis/review/full/assets/evidence/c8618393baeda8653e30.jpg)처럼 관계가 명시되면 브랜드와 운영사를 연결한다.
+- [기존 자동 검사](../../../../poc-catalog-analysis/review_group_api.py)의 `확인`은 원문 인용을 찾았다는 신호다. 해당 인용이 주체와 설명을 실제로 뒷받침하는지 구분한다. [첫 구매 할인](../../../../poc-catalog-analysis/review/full/assets/evidence/73b0ab338e87d4102774.jpg)은 소비자 안내로, [기존 제휴 문구](../../../../poc-catalog-analysis/review/full/assets/evidence/49bb3defb962574bcdd4.jpg)는 관계 단서로 다룬다. 두 문구 모두 신규 거래 요청으로 쓰지 않는다.
 - 기존 가설 69건은 비교용으로 보존한다. 근거 일부가 빠진 20건과 전부 빠진 4건은 누락 상태를 명시한다. 새 가설은 인용 가능한 사실에서 다시 도출하며 기존 가설 자체를 근거로 쓰지 않는다.
 
 ### 공개 자료 조사와 채택
@@ -118,4 +118,4 @@
 
 자료별 최종 채택은 실제 조사 때 기준에 따라 결정한다. SQLite 내부 구조, AI 모델·조사 도구, 화면 구성과 실행 방법은 구현 계획에서 정할 수 있다. 이전 카탈로그 분석에 사용한 API 예산은 이번 조사 예산으로 간주하지 않는다.
 
-2026-12-13 사용자 승인으로 브레인스토밍을 마쳤다. 이후 사용자가 작업별 구현과 독립 검토 방식을 선택하고 실제 공개 자료 조사까지 승인했다. [구현 계획](../plans/2026-12-13-industry-knowledge.md) · [첫 PoC 검증 결과](../../../poc-industry-knowledge/local/acceptance.md)
+2026-12-13 사용자 승인으로 브레인스토밍을 마쳤다. 이후 사용자가 작업별 구현과 독립 검토 방식을 선택하고 실제 공개 자료 조사까지 승인했다. [구현 계획](03-plan.md) · [첫 PoC 검증 결과](../../../local/acceptance.md)

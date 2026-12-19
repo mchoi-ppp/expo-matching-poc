@@ -21,10 +21,12 @@
 
 ```text
 .
-├── docs/
+├── docs/                           # 전체에 걸친 문서 (요구사항, 개발 흐름, 설계 규칙, PoC 간 계약)
 │   ├── REQUIREMENTS.md             # 개발 요구사항과 현재 상태
-│   └── superpowers/                # 설계 및 구현 계획
+│   ├── development-workflow.md     # 개발 흐름 체크리스트
+│   └── design/                     # 설계 문서 규칙과 PoC 간 계약
 ├── poc-catalog-analysis/
+│   ├── docs/design/                # 이 PoC의 설계 문서
 │   ├── data/                       # 카탈로그 원본 이미지
 │   ├── review/                     # 샘플·전체 분석 결과와 정적 검토 화면
 │   ├── review_pipeline.py          # 샘플 이미지 처리
@@ -33,6 +35,7 @@
 │   ├── review_group_api.py         # 업체 그룹별 정보 구조화
 │   └── review_local_ocr.swift      # macOS Vision을 사용하는 로컬 문자 인식
 └── poc-industry-knowledge/
+    ├── docs/                       # 이 PoC의 설계 문서(design)와 기능 문서(features)
     ├── inputs/pet/                 # 공개 자료·산업 지식·검증 기준 입력
     ├── app.py                      # DB 갱신·자동 감사·웹 서버 실행
     ├── pipeline.py                 # 7단계 파이프라인 실행
@@ -153,5 +156,5 @@ python3 -B -W error::ResourceWarning -m unittest discover -s tests -v
 - [카탈로그 분석 PoC](poc-catalog-analysis/README.md)
 - [산업 지식 연결 PoC](poc-industry-knowledge/README.md)
 - [공개 자료 조사 기준](poc-industry-knowledge/research.md)
-- [산업 지식 설계](docs/superpowers/features/2026-12-13-pet-industry-knowledge/02-spec.md)
-- [파이프라인과 시각화 설계](docs/superpowers/features/2026-12-14-industry-knowledge-pipeline/02-spec.md)
+- [산업 지식 설계](poc-industry-knowledge/docs/features/2026-12-13-pet-industry-knowledge/02-spec.md)
+- [파이프라인과 시각화 설계](poc-industry-knowledge/docs/features/2026-12-14-industry-knowledge-pipeline/02-spec.md)
