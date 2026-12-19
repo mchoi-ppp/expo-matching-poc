@@ -6,7 +6,7 @@ covers:
   - poc-industry-knowledge/cloud_review.py
   - poc-industry-knowledge/build_cloudflare.py
   - poc-industry-knowledge/deploy_cloudflare.py
-reviewed_hash: f13f192069e7ae47
+reviewed_hash: 247f804bc6e292b2
 ---
 
 # 컨테이너 구성 (C4 2단계)
@@ -40,7 +40,7 @@ flowchart TB
 
 1. 브라우저가 gateway에 요청합니다.
 2. `/industry`가 아니면 정적 자산을 그대로 돌려줍니다.
-3. `/industry`이면 호스트 이름과 `Cf-Access-Jwt-Assertion` 헤더를 확인합니다. 없으면 403입니다.
+3. `/industry`이면 호스트 이름을 확인하고 `Cf-Access-Jwt-Assertion` 토큰의 서명, 발급자, 대상, 만료를 직접 검증합니다. 하나라도 어긋나면 403입니다. 서명 키를 가져오지 못하면 503이며 통과시키지 않습니다. 검증 항목은 [components/gateway.md](components/gateway.md)를 봅니다.
 4. 통과하면 경로에서 `/industry`를 떼고 `INDUSTRY` 바인딩으로 넘깁니다.
 5. 검토 Worker는 `ReviewWorkspace`의 SQLite를 gzip과 base64로 복원한 뒤 요청을 처리합니다.
 6. POST가 303으로 끝나면 변경된 DB를 다시 저장합니다.

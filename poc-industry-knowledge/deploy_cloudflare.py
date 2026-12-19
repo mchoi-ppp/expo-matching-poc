@@ -11,7 +11,12 @@ from uuid import uuid4
 from build_cloudflare import ROOT, build
 
 
-SETTING_NAMES = ("CLOUDFLARE_ACCOUNT_ID", "GATEWAY_WORKER_NAME", "GATEWAY_HOST")
+SETTING_NAMES = ("CLOUDFLARE_ACCOUNT_ID", "GATEWAY_WORKER_NAME", "GATEWAY_HOST",
+                 "ACCESS_TEAM_DOMAIN", "ACCESS_AUD")
+
+
+# Bindings gateway.mjs reads; the deploy sets all of them explicitly on every upload.
+ACCESS_BINDINGS = ("ALLOWED_HOST", "ACCESS_TEAM_DOMAIN", "ACCESS_AUD")
 
 
 def load_settings(env_file=ROOT / ".env", environ=os.environ):
@@ -67,11 +72,14 @@ def deploy():
         "keep_bindings": ["plain_text", "secret_text"],
         "bindings": [
             *[binding for binding in current.get("bindings", [])
-              if binding["name"] not in {"ASSETS", "INDUSTRY", "ALLOWED_HOST"}
+              if binding["name"] not in {"ASSETS", "INDUSTRY", *ACCESS_BINDINGS}
               and binding["type"] not in {"plain_text", "secret_text"}],
             {"name": "ASSETS", "type": "assets"},
             {"name": "INDUSTRY", "type": "service", "service": "poc-industry-knowledge"},
             {"name": "ALLOWED_HOST", "type": "plain_text", "text": host},
+            {"name": "ACCESS_TEAM_DOMAIN", "type": "plain_text",
+             "text": settings["ACCESS_TEAM_DOMAIN"]},
+            {"name": "ACCESS_AUD", "type": "plain_text", "text": settings["ACCESS_AUD"]},
         ],
         "assets": {"config": {**asset_config, "run_worker_first": ["/industry", "/industry/*"]}},
     }

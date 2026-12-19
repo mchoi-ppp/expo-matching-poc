@@ -65,7 +65,7 @@ Python Worker와 SQLite 기반 Durable Object에서 실행하므로 로컬 PC가
 
 먼저 앞의 명령으로 로컬 검토 DB와 `food`, `supplies` 파이프라인 결과를 준비한다. Node.js와 Wrangler의 Cloudflare 로그인 및 Workers 배포 권한이 필요하다.
 
-배포 대상(계정 ID, 게이트웨이 Worker 이름, 게이트웨이 호스트)은 저장소에 두지 않고 `.env`에서 읽는다. `.env.example`을 `.env`로 복사해 값을 채운다. `.env`는 Git에서 제외되며, 같은 이름의 환경 변수가 있으면 환경 변수가 우선한다.
+배포 대상(계정 ID, 게이트웨이 Worker 이름, 게이트웨이 호스트)과 Access 토큰 검증 값(팀 도메인, 애플리케이션 AUD 태그)은 저장소에 두지 않고 `.env`에서 읽는다. 값이 하나라도 없으면 배포하지 않고 멈춘다. `.env.example`을 `.env`로 복사해 값을 채운다. `.env`는 Git에서 제외되며, 같은 이름의 환경 변수가 있으면 환경 변수가 우선한다.
 
 ```sh
 # poc-industry-knowledge/에서 실행
@@ -76,7 +76,8 @@ python3 -B deploy_cloudflare.py
 - `build_cloudflare.py`는 현재 DB의 일관된 백업, 파이프라인 결과, 조사 입력과 근거 이미지를 `.wrangler/cloud/`에 준비한다. 이 폴더는 Git에서 제외된다.
 - 비공개 `poc-industry-knowledge` Worker에 Python 코드를 배포한다. 공개 주소와 미리보기 주소는 비활성화하고 기존 Worker의 서비스 바인딩으로만 호출한다.
 - `GATEWAY_WORKER_NAME`으로 지정한 기존 Worker의 카탈로그 자산을 `keep_assets`로 보존하면서 `/industry/` 요청을 연결한다. 기존 설정은 `.wrangler/cloud/gateway-settings-before.json`에 보관한다.
-- 게이트웨이는 Worker의 `ALLOWED_HOST` 값과 요청 호스트가 같을 때만 `/industry/`를 통과시킨다. 배포 스크립트가 `GATEWAY_HOST`를 이 값으로 설정하며, 값이 없으면 `/industry/`는 403으로 닫힌다.
+- 게이트웨이는 요청 호스트가 `ALLOWED_HOST`와 같고, `Cf-Access-Jwt-Assertion` 토큰의 서명(RS256), 발급자(`ACCESS_TEAM_DOMAIN`), 대상(`ACCESS_AUD`), 만료가 모두 맞을 때만 `/industry/`를 통과시킨다. 배포 스크립트가 `.env` 값으로 이 세 바인딩을 설정하며, 하나라도 없으면 `/industry/`는 403으로 닫힌다. 서명 키는 Access 팀 도메인의 공개 키 목록에서 가져오고, 가져오지 못하면 503이다.
+- `ACCESS_TEAM_DOMAIN`은 Zero Trust 대시보드의 팀 도메인(`<팀>.cloudflareaccess.com`), `ACCESS_AUD`는 해당 Access 애플리케이션 개요의 "Application Audience (AUD) Tag"다.
 - 클라우드 검토 DB는 최초 접속 시 준비된다. 이후 재배포가 클라우드의 판정과 의견을 초기 DB로 덮어쓰지 않는다. 카탈로그·조사 자료 자체를 바꾸는 경우에는 클라우드 DB 갱신을 별도로 계획해야 한다.
 
 ### 클라우드 실행 검증

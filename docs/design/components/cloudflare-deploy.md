@@ -3,7 +3,7 @@ title: 번들 생성과 배포
 covers:
   - poc-industry-knowledge/build_cloudflare.py
   - poc-industry-knowledge/deploy_cloudflare.py
-reviewed_hash: 2390559450c7529b
+reviewed_hash: 275125e509990b9d
 ---
 
 # 번들 생성과 배포
@@ -23,10 +23,18 @@ reviewed_hash: 2390559450c7529b
 
 ## 배포 (`deploy_cloudflare.py`)
 
-0. `.env`(또는 환경 변수)에서 `CLOUDFLARE_ACCOUNT_ID`, `GATEWAY_WORKER_NAME`, `GATEWAY_HOST`를 읽습니다. 하나라도 없으면 아무것도 배포하지 않고 종료합니다.
+0. `.env`(또는 환경 변수)에서 다섯 가지 값을 읽습니다. 하나라도 없으면 아무것도 배포하지 않고 종료합니다. 값이 빠진 채로 배포하면 gateway가 `/industry`를 모두 막기 때문입니다.
+
+   | 값 | 용도 |
+   |---|---|
+   | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare API 호출 대상 계정 |
+   | `GATEWAY_WORKER_NAME` | 갱신할 gateway Worker 이름 |
+   | `GATEWAY_HOST` | gateway의 `ALLOWED_HOST`로 설정 |
+   | `ACCESS_TEAM_DOMAIN` | gateway의 토큰 발급자와 키 목록 주소 |
+   | `ACCESS_AUD` | gateway가 확인하는 Access 애플리케이션 AUD 태그 |
 1. 번들을 `wrangler deploy`로 배포합니다.
 2. 인증 토큰을 얻고, 기존 gateway 설정을 백업합니다. 백업 위치는 번들 폴더 안의 `gateway-settings-before.json`입니다.
-3. 기존 바인딩은 유지하고 `ASSETS`, `INDUSTRY`, `ALLOWED_HOST`(= `GATEWAY_HOST`)만 새로 씁니다.
+3. 기존 바인딩은 유지하고 `ASSETS`, `INDUSTRY`, `ALLOWED_HOST`, `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`만 새로 씁니다. 세 개의 `plain_text` 값은 배포할 때마다 `.env` 값으로 덮어씁니다.
 4. `run_worker_first`에 `/industry`와 `/industry/*`를 넣어 gateway가 먼저 요청을 받게 합니다.
 5. `gateway.mjs`를 multipart로 업로드합니다. 정적 자산은 `keep_assets`로 보존합니다.
 
@@ -40,7 +48,8 @@ reviewed_hash: 2390559450c7529b
 
 - 배포 스크립트에 되돌리기 명령이 없습니다. 백업 파일로 수동 복원해야 합니다.
 - 번들 생성이 `ROOT.parent`의 `poc-catalog-analysis` 경로에 의존합니다. 레포 구조가 바뀌면 깨집니다.
-- `ALLOWED_HOST` 바인딩을 `keep_bindings`(기존 `plain_text` 유지)와 함께 올리는 업로드가 Cloudflare에서 의도대로 동작하는지는 실제 배포로 확인하지 못했습니다. 배포 후 `/industry/`가 로그인한 호스트에서 열리는지, 다른 호스트에서는 403인지 확인해야 합니다.
+- `ALLOWED_HOST`, `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD` 바인딩을 `keep_bindings`(기존 `plain_text` 유지)와 함께 올리는 업로드가 Cloudflare에서 의도대로 동작하는지는 실제 배포로 확인하지 못했습니다. 배포 후 로그인한 상태로 `/industry/`가 열리는지, 토큰 없이나 다른 호스트에서는 403인지 확인해야 합니다.
+- `ACCESS_TEAM_DOMAIN`과 `ACCESS_AUD`가 실제 Access 설정과 맞는지는 스크립트가 확인하지 않습니다. 틀린 값으로 배포하면 로그인한 사용자도 403을 받습니다. 이 경우 `.env`를 고치고 다시 배포합니다.
 
 ## 관련 문서
 
