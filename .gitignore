@@ -23,3 +23,6 @@ docs/site/
 
 # Archify working folders (outputs go to docs/site)
 .archify/
+
+# Editor settings (local only)
+.vscode/
