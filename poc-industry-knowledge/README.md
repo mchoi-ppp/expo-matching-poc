@@ -25,7 +25,7 @@ python3 -B app.py serve --inputs inputs/pet
 
 - [공개 자료의 발행처·링크·위치·주장](inputs/pet/sources.json) · [과업의 집계 기준](inputs/pet/targets.json)
 - [자동 감사와 실제 근거 대조 결과](local/acceptance.md) · [조사 기준](research.md)
-- [개발 요구사항](../docs/REQUIREMENTS.md) · [승인된 설계](../docs/superpowers/specs/2026-12-13-pet-industry-knowledge-design.md) · [구현 계획](../docs/superpowers/plans/2026-12-13-industry-knowledge.md)
+- [개발 요구사항](../docs/REQUIREMENTS.md) · [승인된 설계](../docs/superpowers/features/2026-12-13-pet-industry-knowledge/02-spec.md) · [구현 계획](../docs/superpowers/features/2026-12-13-pet-industry-knowledge/03-plan.md)
 
 ## 단계별 파이프라인과 용품 확장 검증
 
@@ -44,7 +44,7 @@ python3 -B -W error::ResourceWarning -m unittest discover -s tests -v
 실제 표본에서 LEFU·PEALTH의 공통 제조 역할을 SINOFIZ에 재사용했다. 용품 확장의 7단계에서 KREI 근거로 위탁 제조 역할을 추가해 LEFU의 보류 매핑을 연결했다. IIPE와 매기앤보는 보류했다. 신규 매핑과 가설은 모두 미검토 상태다. 기존 검토 화면은 기본 DB를 사용하며 새 실행을 편집하는 화면은 포함하지 않는다.
 
 - [실제 두 실행의 검증 결과와 한계](local/pipeline/acceptance.md)
-- [파이프라인 설계 및 시각화 데이터 계약](../docs/superpowers/specs/2026-12-14-industry-knowledge-pipeline-design.md#시각화-설계)
+- [파이프라인 설계 및 시각화 데이터 계약](../docs/superpowers/features/2026-12-14-industry-knowledge-pipeline/02-spec.md#시각화-설계)
 
 ### 웹에서 검증하기
 
@@ -54,3 +54,41 @@ python3 -B -W error::ResourceWarning -m unittest discover -s tests -v
 - **관계 그래프**에서 영역 간 관계, 영역 소속, 업체 관계를 선택한다. 노드에서는 직접 연결을 강조하고 연결선에서는 원문·시점·관계 상태를 확인한다. 가설은 상대 업체 유형과 조건으로 표시한다.
 
 이 화면은 저장된 실행 결과를 읽는다. 포함된 용품 확장 결과에는 문서에 기록된 몬지–밀레펫 사례와 LEFU의 협력 업체 유형 가설이 있다. 영역 간 관계는 해당 표본에서 근거가 확인되지 않아 비어 있다.
+
+## 외부 접속과 판정 저장
+
+외부 검토 화면(`https://<GATEWAY_HOST>/industry/`, 호스트는 `.env`에 지정)은 기존 카탈로그와 같은 Cloudflare Access 로그인 보호를 사용한다. 접속 권한은 Cloudflare Access 정책에서 관리하며 GitHub 저장소 접근 권한과는 별개다.
+
+Python Worker와 SQLite 기반 Durable Object에서 실행하므로 로컬 PC가 꺼져 있어도 조회와 판정·의견 저장이 가능하다. 외부에서 저장한 검토 DB는 Cloudflare에 영구 보관되며, 로컬 `local/knowledge.sqlite3`와는 별개다. 로컬과 클라우드 사이의 자동 동기화는 없다.
+
+### 배포하기
+
+먼저 앞의 명령으로 로컬 검토 DB와 `food`, `supplies` 파이프라인 결과를 준비한다. Node.js와 Wrangler의 Cloudflare 로그인 및 Workers 배포 권한이 필요하다.
+
+배포 대상(계정 ID, 게이트웨이 Worker 이름, 게이트웨이 호스트)은 저장소에 두지 않고 `.env`에서 읽는다. `.env.example`을 `.env`로 복사해 값을 채운다. `.env`는 Git에서 제외되며, 같은 이름의 환경 변수가 있으면 환경 변수가 우선한다.
+
+```sh
+# poc-industry-knowledge/에서 실행
+cp .env.example .env   # 처음 한 번만, 이후 값을 채운다
+python3 -B deploy_cloudflare.py
+```
+
+- `build_cloudflare.py`는 현재 DB의 일관된 백업, 파이프라인 결과, 조사 입력과 근거 이미지를 `.wrangler/cloud/`에 준비한다. 이 폴더는 Git에서 제외된다.
+- 비공개 `poc-industry-knowledge` Worker에 Python 코드를 배포한다. 공개 주소와 미리보기 주소는 비활성화하고 기존 Worker의 서비스 바인딩으로만 호출한다.
+- `GATEWAY_WORKER_NAME`으로 지정한 기존 Worker의 카탈로그 자산을 `keep_assets`로 보존하면서 `/industry/` 요청을 연결한다. 기존 설정은 `.wrangler/cloud/gateway-settings-before.json`에 보관한다.
+- 게이트웨이는 Worker의 `ALLOWED_HOST` 값과 요청 호스트가 같을 때만 `/industry/`를 통과시킨다. 배포 스크립트가 `GATEWAY_HOST`를 이 값으로 설정하며, 값이 없으면 `/industry/`는 403으로 닫힌다.
+- 클라우드 검토 DB는 최초 접속 시 준비된다. 이후 재배포가 클라우드의 판정과 의견을 초기 DB로 덮어쓰지 않는다. 카탈로그·조사 자료 자체를 바꾸는 경우에는 클라우드 DB 갱신을 별도로 계획해야 한다.
+
+### 클라우드 실행 검증
+
+```sh
+python3 -B build_cloudflare.py
+npx --yes wrangler dev --config .wrangler/cloud/wrangler.json --port 8787 --local --persist-to .wrangler/cloud/storage
+```
+
+로컬 Workers 런타임에서 [검토 화면](http://127.0.0.1:8787/)을 확인할 수 있다. 이 명령은 비공개 백엔드를 직접 실행하므로, 응답 HTML의 `/industry/` 접두 경로는 실제 배포된 게이트웨이를 통해 확인한다. 검증용 저장소는 `.wrangler/cloud/storage`이며 실제 클라우드 DB와 분리된다.
+
+```sh
+python3 -B -W error::ResourceWarning -m unittest discover -s tests -v
+node --test tests/gateway.test.mjs
+```
