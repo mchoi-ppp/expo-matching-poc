@@ -8,6 +8,8 @@
 |---|---|---|
 | [overview.md](overview.md) | 1. Context | 시스템, 사용자, 외부 서비스 |
 | [containers.md](containers.md) | 2. Container | 실행 단위와 데이터 흐름 |
+| [catalog-analysis.md](catalog-analysis.md) | 2. Container | 스캔 이미지에서 업체별 검토 자료를 만드는 로컬 스크립트 |
+| [components/catalog-output-contract.md](components/catalog-output-contract.md) | 3. Component | 카탈로그 산출물(`data.js`, 근거 이미지)의 생산자·소비자 계약 |
 | [components/cloud-review.md](components/cloud-review.md) | 3. Component | 검토 화면을 Cloudflare에서 돌리는 어댑터 |
 | [components/gateway.md](components/gateway.md) | 3. Component | 공개 진입점과 경로 분기 |
 | [components/cloudflare-deploy.md](components/cloudflare-deploy.md) | 3. Component | 번들 생성과 배포 |
