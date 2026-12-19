@@ -2,7 +2,8 @@
 
 ## 건너뛴 단계
 - `01-brainstorm.md`, `03-plan.md`: 작성하지 않았다. 요구가 "JWT 서명 검증 추가"로 구체적이었고, 설계는 `02-spec.md`에 바로 적었다.
-- `06-review.md`, `07-finish.md`: 작성하지 않았다. 아직 코드 리뷰(`/pr-review-toolkit:review-pr`, `/security-review`)를 하지 않았고 커밋도 하지 않았다.
+- `06-review.md`: 작성하지 않았다. 구현 시점에는 코드 리뷰를 하지 않았다. 이후 `/security-review`를 실행했고 그 결과는 `07-finish.md`의 "리뷰" 절에 있다.
+- `07-finish.md`: 구현 시점에는 커밋 전이라 쓰지 않았고, 병합 후 작성했다.
 
 ## 구현 순서 (TDD)
 1. `tests/gateway.test.mjs`를 먼저 다시 썼다(15개). 기존 구현에서 실행해 **11개가 실패**하는 것을 확인했다. 기존 구현은 헤더가 있으면 어떤 값이든 통과시킨다.
