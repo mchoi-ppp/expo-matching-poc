@@ -41,12 +41,13 @@ superpowers로 기능을 개발할 때 각 단계의 산출물을 기능 폴더�
 
 ## 설계 문서
 
-- 원본은 Markdown이고, HTML은 필요할 때만 `docs/site/`에 만듭니다. 커밋하지 않습니다.
+- 설계 문서는 draw.io 파일(`.drawio`) 하나로 통일합니다. Markdown·SVG 사본은 두지 않습니다. 동기화 정보(`covers`, `reviewed_hash`)는 파일 안의 meta 도형 속성에 있습니다. 읽기용 HTML은 `python3 scripts/build_design_site.py`로 각 PoC의 `docs/site/index.html`에 만들고 커밋하지 않습니다.
+- 각 박스에는 이름과 짧은 설명을 붙이고, 판단 흐름은 4컬럼(개요·입력·전체 과정·출력)으로 그립니다.
 - 자세한 규칙은 `docs/design/README.md`를 따릅니다.
 
 ## 다이어그램 (Archify)
 
 - Archify 스킬로 만든 다이어그램은 최종 HTML만 `docs/site/`에 둡니다. 스킬 기본 출력 폴더인 `.archify/`는 작업용이고 `.gitignore`에 있습니다.
 - 다이어그램의 원본 JSON(`candidate.json`)은 커밋하지 않습니다. 설계 내용의 원본은 여전히 `docs/design/`과 `poc-*/docs/design/`의 Markdown입니다.
-- 다이어그램을 설계 문서에 반영할 때는 Markdown 본문을 먼저 고치고, 그 뒤 `check_design_docs.py --stamp`로 기록합니다.
+- 다이어그램을 설계 문서에 반영할 때는 `.drawio` 원본을 먼저 고치고, 그 뒤 `check_design_docs.py --stamp`로 기록합니다.
 - Archify의 업데이트 확인을 끄려면 `ARCHIFY_UPDATE_CHECK_DISABLED=1`을 설정합니다.

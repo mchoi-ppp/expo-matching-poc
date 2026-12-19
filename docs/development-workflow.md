@@ -84,7 +84,7 @@
 - [ ] 코드에 없는 내용은 지우고, 모르는 것은 "확인이 필요한 점"에 적는다.
 - [ ] 외부 사실(한도, 사양)은 출처 링크와 확인 날짜를 함께 적는다.
 - [ ] 문서를 고친 뒤 `--stamp <문서>`로 기록한다.
-- [ ] 다이어그램이 필요하면 Mermaid를 문서 본문에 직접 쓴다. 시각화가 필요할 때만 Archify로 HTML을 만들어 `docs/site/`에 둔다 (커밋하지 않음).
+- [ ] 문서는 `.drawio` 하나로 고친다(draw.io 앱, 압축 끄기). 박스마다 짧은 설명을 붙이고, 판단 흐름은 4컬럼으로 그린다. 읽기용 HTML은 `python3 scripts/build_design_site.py`로 `<PoC 폴더>/docs/site/index.html`(PoC마다 한 파일)로 만든다 (커밋하지 않음).
 - [ ] HTML이 필요하면 markdown-html-skills로 설계 문서를 변환해 `docs/site/`에 둔다 (`docs/design/`과 `poc-*/docs/design/`).
 - [ ] 문서 변경만 `/commit`으로 커밋한다.
 

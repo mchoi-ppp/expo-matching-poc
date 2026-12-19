@@ -19,7 +19,7 @@ venv/
 poc-industry-knowledge/local/
 
 # Generated design-doc HTML (on demand, not committed)
-docs/site/
+**/docs/site/
 
 # Archify working folders (outputs go to docs/site)
 .archify/

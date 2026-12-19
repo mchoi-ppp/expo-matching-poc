@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
 """설계 문서와 코드의 동기화 상태를 확인합니다. 경고만 하고 실패시키지 않습니다.
 
-문서 frontmatter 형식:
-    ---
-    title: ...
-    covers:
-      - poc-industry-knowledge/cloud_review.py
-    reviewed_hash: <해시>
-    ---
+설계 문서는 draw.io 파일(.drawio)입니다. 첫 페이지에 id가 "meta"인 도형이 있고,
+그 도형의 속성(draw.io에서 도형 선택 후 Ctrl+M)에 동기화 정보가 들어 있습니다.
+    covers         문서가 다루는 파일 경로 (줄바꿈으로 구분, 저장소 루트 기준)
+    reviewed_hash  covers 파일 내용의 지문
+    doc_title      문서 제목
 
-reviewed_hash는 covers에 적힌 파일 내용의 지문입니다. 코드가 바뀌면 지문이 달라지고,
-문서를 검토한 뒤 --stamp로 지문을 갱신해야 경고가 사라집니다.
+코드가 바뀌면 지문이 달라지고, 문서를 검토한 뒤 --stamp로 지문을 갱신해야 경고가 사라집니다.
 
 사용법:
     python3 scripts/check_design_docs.py              # 전체 상태 보고
@@ -19,36 +16,58 @@ reviewed_hash는 covers에 적힌 파일 내용의 지문입니다. 코드가 �
 """
 
 import argparse
+import base64
 import hashlib
+import html
 import json
 import re
 import sys
+import urllib.parse
+import zlib
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 DESIGN_DIRS = [REPO / "docs/design", *sorted(REPO.glob("poc-*/docs/design"))]
+META_RE = re.compile(r"<object\b[^>]*\bid=\"meta\"[^>]*>", re.S)
+
+
+def _decompress(payload):
+    """압축 저장된 draw.io 페이지(base64+deflate+URL 인코딩)를 풉니다."""
+    raw = zlib.decompress(base64.b64decode(payload), -15)
+    return urllib.parse.unquote(raw.decode("utf-8"))
+
+
+def _meta_tag(text):
+    match = META_RE.search(text)
+    if match:
+        return match
+    # draw.io 앱이 압축해서 저장했다면 각 페이지를 풀어서 찾습니다. 읽기만 가능합니다.
+    for body in re.findall(r"<diagram\b[^>]*>([^<]+)</diagram>", text):
+        try:
+            match = META_RE.search(_decompress(body.strip()))
+        except Exception:
+            continue
+        if match:
+            return match
+    return None
+
+
+def _attr(tag, name):
+    match = re.search(rf'\b{name}="([^"]*)"', tag)
+    return html.unescape(match.group(1)) if match else ""
 
 
 def parse_doc(path):
-    """frontmatter에서 title, covers, reviewed_hash를 읽습니다. 외부 라이브러리를 쓰지 않습니다."""
+    """meta 도형에서 title, covers, reviewed_hash를 읽습니다. 외부 라이브러리를 쓰지 않습니다."""
     text = path.read_text(encoding="utf-8")
-    match = re.match(r"---\n(.*?)\n---\n", text, re.S)
-    if not match:
-        return None, text, {"title": path.stem, "covers": [], "reviewed_hash": ""}
+    match = _meta_tag(text)
     meta = {"title": path.stem, "covers": [], "reviewed_hash": ""}
-    in_covers = False
-    for line in match.group(1).splitlines():
-        if line.startswith("covers:"):
-            in_covers = True
-            continue
-        if in_covers and line.startswith("  - "):
-            meta["covers"].append(line[4:].strip())
-            continue
-        in_covers = False
-        if line.startswith("title:"):
-            meta["title"] = line.split(":", 1)[1].strip()
-        elif line.startswith("reviewed_hash:"):
-            meta["reviewed_hash"] = line.split(":", 1)[1].strip()
+    if not match:
+        return None, text, meta
+    tag = match.group(0)
+    meta["title"] = _attr(tag, "doc_title") or path.stem
+    meta["covers"] = [c.strip() for c in _attr(tag, "covers").splitlines() if c.strip()]
+    meta["reviewed_hash"] = _attr(tag, "reviewed_hash")
     return match, text, meta
 
 
@@ -63,7 +82,7 @@ def fingerprint(covers):
 
 
 def all_docs():
-    return sorted(p for d in DESIGN_DIRS for p in d.rglob("*.md") if p.name != "README.md")
+    return sorted(p for d in DESIGN_DIRS for p in d.rglob("*.drawio"))
 
 
 def status(path):
@@ -103,17 +122,17 @@ def stamp(target):
     if not doc.is_absolute():
         doc = (REPO / target).resolve()
     match, text, meta = parse_doc(doc)
-    if match is None:
-        sys.exit(f"frontmatter가 없습니다: {doc}")
+    if match is None or match.group(0) not in text:
+        sys.exit(f"meta 도형을 찾지 못했습니다(압축 저장이면 draw.io에서 '압축' 옵션을 끄세요): {doc}")
     if not meta["covers"]:
         sys.exit(f"covers가 비어 있습니다: {doc}")
     new_hash = fingerprint(meta["covers"])
-    block = match.group(1)
-    if "reviewed_hash:" in block:
-        block = re.sub(r"^reviewed_hash:.*$", f"reviewed_hash: {new_hash}", block, flags=re.M)
+    tag = match.group(0)
+    if re.search(r'\breviewed_hash="[^"]*"', tag):
+        new_tag = re.sub(r'\breviewed_hash="[^"]*"', f'reviewed_hash="{new_hash}"', tag)
     else:
-        block = block + f"\nreviewed_hash: {new_hash}"
-    doc.write_text(text.replace(match.group(1), block, 1), encoding="utf-8")
+        new_tag = tag[:-1] + f' reviewed_hash="{new_hash}">'
+    doc.write_text(text.replace(tag, new_tag, 1), encoding="utf-8")
     print(f"기록: {doc.relative_to(REPO)} -> {new_hash}")
     return 0
 
