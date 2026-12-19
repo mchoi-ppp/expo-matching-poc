@@ -25,7 +25,7 @@ python3 -B app.py serve --inputs inputs/pet
 
 - [공개 자료의 발행처·링크·위치·주장](inputs/pet/sources.json) · [과업의 집계 기준](inputs/pet/targets.json)
 - [자동 감사와 실제 근거 대조 결과](local/acceptance.md) · [조사 기준](research.md)
-- [개발 요구사항](../docs/REQUIREMENTS.md) · [승인된 설계](../docs/superpowers/features/2026-12-13-pet-industry-knowledge/02-spec.md) · [구현 계획](../docs/superpowers/features/2026-12-13-pet-industry-knowledge/03-plan.md)
+- [개발 요구사항](../docs/REQUIREMENTS.md) · [승인된 설계](docs/features/2026-12-13-pet-industry-knowledge/02-spec.md) · [구현 계획](docs/features/2026-12-13-pet-industry-knowledge/03-plan.md)
 
 ## 단계별 파이프라인과 용품 확장 검증
 
@@ -44,7 +44,7 @@ python3 -B -W error::ResourceWarning -m unittest discover -s tests -v
 실제 표본에서 LEFU·PEALTH의 공통 제조 역할을 SINOFIZ에 재사용했다. 용품 확장의 7단계에서 KREI 근거로 위탁 제조 역할을 추가해 LEFU의 보류 매핑을 연결했다. IIPE와 매기앤보는 보류했다. 신규 매핑과 가설은 모두 미검토 상태다. 기존 검토 화면은 기본 DB를 사용하며 새 실행을 편집하는 화면은 포함하지 않는다.
 
 - [실제 두 실행의 검증 결과와 한계](local/pipeline/acceptance.md)
-- [파이프라인 설계 및 시각화 데이터 계약](../docs/superpowers/features/2026-12-14-industry-knowledge-pipeline/02-spec.md#시각화-설계)
+- [파이프라인 설계 및 시각화 데이터 계약](docs/features/2026-12-14-industry-knowledge-pipeline/02-spec.md#시각화-설계)
 
 ### 웹에서 검증하기
 
