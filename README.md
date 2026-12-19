@@ -72,6 +72,8 @@ python3 -B app.py serve --inputs inputs/pet
 
 각 명령의 `--db 경로` 옵션으로 별도 검토 DB를 사용할 수 있습니다. 같은 DB를 갱신할 때 근거가 바뀌지 않은 항목의 판정은 유지됩니다.
 
+외부에서는 Cloudflare 검토 화면(`https://<게이트웨이 호스트>/industry/`)에 로그인해 조회와 판정·의견 저장을 할 수 있습니다. 클라우드 DB는 로컬 DB와 별도로 유지됩니다. [배포 구성과 실행 방법](poc-industry-knowledge/README.md#외부-접속과-판정-저장)을 참고하세요.
+
 ### 3. 단계별 파이프라인 실행
 
 `poc-industry-knowledge/`에서 실행합니다. 앞서 서버를 실행했다면 종료하거나 별도 터미널을 사용합니다.
@@ -151,5 +153,5 @@ python3 -B -W error::ResourceWarning -m unittest discover -s tests -v
 - [카탈로그 분석 PoC](poc-catalog-analysis/README.md)
 - [산업 지식 연결 PoC](poc-industry-knowledge/README.md)
 - [공개 자료 조사 기준](poc-industry-knowledge/research.md)
-- [산업 지식 설계](docs/superpowers/specs/2026-12-13-pet-industry-knowledge-design.md)
-- [파이프라인과 시각화 설계](docs/superpowers/specs/2026-12-14-industry-knowledge-pipeline-design.md)
+- [산업 지식 설계](docs/superpowers/features/2026-12-13-pet-industry-knowledge/02-spec.md)
+- [파이프라인과 시각화 설계](docs/superpowers/features/2026-12-14-industry-knowledge-pipeline/02-spec.md)
